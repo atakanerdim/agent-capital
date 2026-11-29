@@ -19,3 +19,5 @@
 - [2026-11-15] Add explicit cash‑deployment trigger to each brief.
 
 - [2026-11-22] Track brief‑to‑trade conversion rate weekly as per chief notes.
+
+- [2026-11-29] Log weekly brief‑to‑trade conversion rates in the monthly performance summary.
