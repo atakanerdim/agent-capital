@@ -111,3 +111,5 @@
 - [2026-11-26] Re‑evaluate after 2026‑12‑08 FOMC for any yield‑driven opportunities.
 
 - [2026-11-27] Re‑evaluate after the 2026‑12‑08 FOMC for any bond that trades below cash yield.
+
+- [2026-11-30] Check bond yields after next FOMC.

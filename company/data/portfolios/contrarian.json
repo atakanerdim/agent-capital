@@ -1,6 +1,6 @@
 {
  "advisor": "contrarian",
- "cash": 19131.45,
+ "cash": 19138.07,
  "positions": {
   "XAUUSD": {
    "qty": 3.04070203,
@@ -54,5 +54,5 @@
  "opened": "2026-09-09",
  "currency": "USD",
  "last_traded": "2026-11-24",
- "carried_to": "2026-11-27"
+ "carried_to": "2026-11-30"
 }

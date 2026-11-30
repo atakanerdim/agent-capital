@@ -113,3 +113,5 @@
 - [2026-11-26] Watch WTI if it breaches $90 – could signal a shift.
 
 - [2026-11-27] Monitor the upcoming FOMC minutes for any shift in rate expectations that could impact oil demand
+
+- [2026-11-30] Watch TLT price for any early signs of yield compression over the next month.
