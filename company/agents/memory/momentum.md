@@ -105,3 +105,5 @@
 - [2026-11-26] Pull prior price data before next scan to spot momentum signals.
 
 - [2026-11-27] Obtain prior price data before next momentum scan.
+
+- [2026-11-30] Remember to load prior price data before the next momentum scan.

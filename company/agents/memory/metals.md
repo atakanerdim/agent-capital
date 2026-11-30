@@ -113,3 +113,5 @@
 - [2026-11-26] Re‑check combined gold‑silver price change tomorrow.
 
 - [2026-11-27] Re‑check combined gold‑silver 5‑day change tomorrow.
+
+- [2026-11-30] Watch the 5‑day combined gold‑silver price change; trim if >5% drop.

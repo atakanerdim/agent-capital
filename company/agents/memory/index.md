@@ -107,3 +107,5 @@
 - [2026-11-25] If cash exceeds 27% next week, add $100 to the most under‑weight core fund.
 
 - [2026-11-27] Watch cash after next overnight T‑bill accrual; may need another $100 buy if cash >27%.
+
+- [2026-11-30] Monitor TLT weight after next overnight T‑bill accrual; may need another $100.
