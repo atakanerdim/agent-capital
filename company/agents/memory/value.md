@@ -115,3 +115,5 @@
 - [2026-11-27] Re‑evaluate bond discounts after next FOMC meeting.
 
 - [2026-11-30] Re‑evaluate bond caps after next FOMC meeting for possible cheap entry.
+
+- [2026-12-01] Check post‑FOMC bond price moves for potential cheap entries.

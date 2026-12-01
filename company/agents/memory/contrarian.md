@@ -115,3 +115,5 @@
 - [2026-11-27] Monitor the upcoming FOMC minutes for any shift in rate expectations that could impact oil demand
 
 - [2026-11-30] Watch TLT price for any early signs of yield compression over the next month.
+
+- [2026-12-01] Track Dec 8 FOMC minutes for any yield‑curve impact

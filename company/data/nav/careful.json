@@ -406,6 +406,13 @@
    "cash": 100913.65,
    "invested": 0.0,
    "unpriced": []
+  },
+  {
+   "date": "2026-12-01",
+   "nav": 100925.3,
+   "cash": 100925.3,
+   "invested": 0.0,
+   "unpriced": []
   }
  ]
 }
