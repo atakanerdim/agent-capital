@@ -113,3 +113,5 @@
 - [2026-11-27] If Dec 8 FOMC signals higher rates, trim SHY and consider TIP addition.
 
 - [2026-11-30] If WTI climbs above $90, consider rebuilding XOM exposure.
+
+- [2026-12-01] Hold steady into Dec 8 FOMC; reassess duration tilt and energy weighting post-SEP.

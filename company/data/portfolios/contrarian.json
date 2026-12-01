@@ -1,6 +1,6 @@
 {
  "advisor": "contrarian",
- "cash": 19138.07,
+ "cash": 19196.07,
  "positions": {
   "XAUUSD": {
    "qty": 3.04070203,
@@ -13,10 +13,6 @@
   "XAGUSD": {
    "qty": 470.21630899,
    "cost": 26320.61
-  },
-  "NVDA": {
-   "qty": 13.47616146,
-   "cost": 2529.23
   },
   "LQD": {
    "qty": 3.188e-05,
@@ -49,10 +45,14 @@
   "SHY": {
    "qty": 85.86849853,
    "cost": 7000.0
+  },
+  "TLT": {
+   "qty": 24.53686664,
+   "cost": 2000.0
   }
  },
  "opened": "2026-09-09",
  "currency": "USD",
- "last_traded": "2026-11-24",
- "carried_to": "2026-11-30"
+ "last_traded": "2026-12-01",
+ "carried_to": "2026-12-01"
 }

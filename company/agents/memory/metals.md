@@ -115,3 +115,5 @@
 - [2026-11-27] Re‑check combined gold‑silver 5‑day change tomorrow.
 
 - [2026-11-30] Watch the 5‑day combined gold‑silver price change; trim if >5% drop.
+
+- [2026-12-01] Re‑evaluate metal exposure after 2026-12-08 FOMC results.

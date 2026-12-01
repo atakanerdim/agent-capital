@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-01",
+ "advisors": {
+  "momentum": {
+   "orders": [],
+   "rejected": [],
+   "note": "Without prior price series I cannot identify clear upward moves, so I stay in cash earning the Treasury bill rate. I will load historical prices before the next scan.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "f3fb18cee7d4",
+   "prompt_sha": "bf7d449b108b",
+   "memory_sha": "66d940473f08",
+   "nav_before": 100925.3,
+   "decided_utc": "2026-12-01T05:04:58+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26",
+    "fomc:2026-12-08"
+   ]
+  },
+  "value": {
+   "orders": [],
+   "rejected": [],
+   "note": "Both EMB and HYG are at the 25% allocation limit and still modestly discounted, but no clear cheaper instrument is evident today. Cash will remain swept at the Treasury rate while I watch the upcoming FOMC for bond discount widening.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "f3fb18cee7d4",
+   "prompt_sha": "e61c074f59e9",
+   "memory_sha": "632a81f01e79",
+   "nav_before": 99148.82,
+   "decided_utc": "2026-12-01T05:04:59+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26",
+    "fomc:2026-12-08"
+   ]
+  },
+  "macro": {
+   "orders": [],
+   "rejected": [],
+   "note": "With WTI crude hovering around $83.70 and the December FOMC meeting just a week away, the macro landscape offers no justification for forcing new capital into risk. The portfolio remains anchored by short Treasuries, TIPs, and high-yielding overnight cash while holding core exposure in energy. We will let the Federal Reserve deliver its updated Summary of Economic Projections before deciding whether to adjust our duration tilt or cyclicals.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "f3fb18cee7d4",
+   "prompt_sha": "5c00e8b8732d",
+   "memory_sha": "f8345b75420b",
+   "nav_before": 91675.41,
+   "decided_utc": "2026-12-01T05:05:24+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26",
+    "fomc:2026-12-08"
+   ]
+  },
+  "careful": {
+   "orders": [],
+   "rejected": [],
+   "note": "With the 2026-12-08 FOMC meeting imminent and no clear yield advantage over the 4.15% Treasury‑bill rate, I see no compelling edge today. Holding cash continues to protect the downside while earning the risk‑free rate.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "f3fb18cee7d4",
+   "prompt_sha": "bd8b9599dd5d",
+   "memory_sha": "944d70cb93b1",
+   "nav_before": 100925.3,
+   "decided_utc": "2026-12-01T05:06:10+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26",
+    "fomc:2026-12-08"
+   ]
+  },
+  "contrarian": {
+   "orders": [
+    {
+     "action": "sell",
+     "instrument": "NVDA",
+     "qty": 13.476171746968205,
+     "price": 152.55,
+     "amount_usd": 2055.79,
+     "reason": "trim losing tech exposure and free cash for a contrarian bond play",
+     "conviction": 0.6,
+     "horizon_days": null,
+     "considered": []
+    },
+    {
+     "action": "buy",
+     "instrument": "TLT",
+     "qty": 24.536866642129798,
+     "price": 81.51,
+     "amount_usd": 2000.0,
+     "reason": "add long‑duration Treasury as a hedge against the crowd’s equity bias",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "IEF",
+       "why_not": "duration shorter than TLT"
+      },
+      {
+       "instrument": "LQD",
+       "why_not": "higher credit risk"
+      },
+      {
+       "instrument": "TIP",
+       "why_not": "inflation link less relevant now"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Equities look overbought as peers pile into US stocks; I’m shifting a bit into long‑duration Treasuries expecting yields to ease after the upcoming Fed meeting. The move also reduces my exposure to the steep NVDA loss.",
+   "schema_gaps": 1,
+   "held": null,
+   "snapshot_id": "f3fb18cee7d4",
+   "prompt_sha": "cc583b70b187",
+   "memory_sha": "27b0e535ed01",
+   "nav_before": 89223.07,
+   "decided_utc": "2026-12-01T05:06:11+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26",
+    "fomc:2026-12-08"
+   ]
+  },
+  "fx": {
+   "orders": [],
+   "rejected": [],
+   "note": "The next FOMC meeting is a week away and there is no fresh data to tilt the USD outlook. I will keep the portfolio in cash to earn the 4.15% Treasury bill rate while awaiting clearer Fed guidance on interest rates.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "f3fb18cee7d4",
+   "prompt_sha": "f0d2ceb91983",
+   "memory_sha": "f4f69e5a10a8",
+   "nav_before": 100785.07,
+   "decided_utc": "2026-12-01T05:06:37+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26",
+    "fomc:2026-12-08"
+   ]
+  },
+  "metals": {
+   "orders": [],
+   "rejected": [],
+   "note": "Gold has fallen sharply (~16.5% since purchase) while silver is only modestly down, and the FOMC meeting tomorrow could sustain rate‑hawk pressure on metals. I keep exposure modest at ~13% of NAV, well under the 15% limit, and no forced trim is triggered.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "f3fb18cee7d4",
+   "prompt_sha": "263a00ce1ccc",
+   "memory_sha": "08a583bf35af",
+   "nav_before": 92561.67,
+   "decided_utc": "2026-12-01T05:08:31+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26",
+    "fomc:2026-12-08"
+   ]
+  },
+  "index": {
+   "orders": [],
+   "rejected": [],
+   "note": "Cash sits at 26.3% of NAV, below the 30% trigger and only slightly above the 25% target. Core holdings SPY, EFA and TLT are each within 0.3% of their 25% target, well inside the 0.5% drift band. No rebalancing is required today.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "f3fb18cee7d4",
+   "prompt_sha": "9068927043b5",
+   "memory_sha": "5dcbad2d49cc",
+   "nav_before": 97955.05,
+   "decided_utc": "2026-12-01T05:10:24+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26",
+    "fomc:2026-12-08"
+   ]
+  }
+ }
+}
