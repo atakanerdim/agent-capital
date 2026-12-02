@@ -109,3 +109,5 @@
 - [2026-11-30] Remember to load prior price data before the next momentum scan.
 
 - [2026-12-01] Load prior price data for momentum analysis tomorrow.
+
+- [2026-12-02] Load prior price data before next momentum scan.
