@@ -1,6 +1,6 @@
 {
  "advisor": "contrarian",
- "cash": 19196.07,
+ "cash": 24198.28,
  "positions": {
   "XAUUSD": {
    "qty": 3.04070203,
@@ -11,8 +11,8 @@
    "cost": 0.0
   },
   "XAGUSD": {
-   "qty": 470.21630899,
-   "cost": 26320.61
+   "qty": 353.24356364,
+   "cost": 19773.0
   },
   "LQD": {
    "qty": 3.188e-05,
@@ -53,6 +53,6 @@
  },
  "opened": "2026-09-09",
  "currency": "USD",
- "last_traded": "2026-12-01",
- "carried_to": "2026-12-01"
+ "last_traded": "2026-12-02",
+ "carried_to": "2026-12-02"
 }
