@@ -113,3 +113,5 @@
 - [2026-12-01] If cash exceeds 27% after next T‑bill accrual, execute a $100 buy into the most under‑weight core fund.
 
 - [2026-12-02] Watch cash after next overnight T‑bill accrual; keep it ≤27%.
+
+- [2026-12-03] Monitor TLT drift after the upcoming 2026‑12‑08 FOMC meeting.

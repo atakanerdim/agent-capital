@@ -117,3 +117,5 @@
 - [2026-12-01] Re‑evaluate after the 2026‑12‑08 FOMC for any bond that offers a spread over cash.
 
 - [2026-12-02] Hold 100% cash through the 2026-12-08 FOMC meeting.
+
+- [2026-12-03] Check bond spreads after the 2026‑12‑08 FOMC for any asset beating cash yield.
