@@ -119,3 +119,5 @@
 - [2026-12-01] Re‑evaluate FX and US bond exposure after the 2026‑12‑08 FOMC meeting.
 
 - [2026-12-02] Reevaluate EURUSD and GBPUSD after the Dec 8 FOMC meeting.
+
+- [2026-12-03] Re‑evaluate EURUSD and GBPUSD after 2026‑12‑08 FOMC results.

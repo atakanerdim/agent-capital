@@ -117,3 +117,5 @@
 - [2026-12-01] Hold steady into Dec 8 FOMC; reassess duration tilt and energy weighting post-SEP.
 
 - [2026-12-02] Monitor post‑FOMC rate guidance for any need to adjust duration exposure.
+
+- [2026-12-03] If Dec 8 rates rise >25 bps, consider further cuts to long‑bond positions.
