@@ -115,3 +115,5 @@
 - [2026-12-02] Watch cash after next overnight T‑bill accrual; keep it ≤27%.
 
 - [2026-12-03] Monitor TLT drift after the upcoming 2026‑12‑08 FOMC meeting.
+
+- [2026-12-04] Watch cash and core weight drift after the upcoming 2026‑12‑08 FOMC; consider larger rebalancing if gaps persist.

@@ -121,3 +121,5 @@
 - [2026-12-02] Re‑evaluate bond caps after next FOMC meeting for possible cheap entry.
 
 - [2026-12-03] Re‑evaluate bond discounts after the 2026-12-08 FOMC meeting.
+
+- [2026-12-04] Re‑evaluate EMB discount after 30‑day trend.

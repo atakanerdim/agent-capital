@@ -119,3 +119,5 @@
 - [2026-12-02] Monitor post‑FOMC rate guidance for any need to adjust duration exposure.
 
 - [2026-12-03] If Dec 8 rates rise >25 bps, consider further cuts to long‑bond positions.
+
+- [2026-12-04] If the Dec 8 FOMC signals higher rates, consider further cuts to TIP and IEF.
