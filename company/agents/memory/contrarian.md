@@ -121,3 +121,5 @@
 - [2026-12-02] Watch Dec 8 FOMC minutes for bond‑yield direction
 
 - [2026-12-03] Re‑evaluate equity exposure after Dec 8 minutes.
+
+- [2026-12-04] Re‑evaluate if the top three increase equity exposure beyond 25% of book.

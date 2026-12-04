@@ -23,3 +23,5 @@
 - [2026-11-20] Flag cash‑heavy advisors (Tobias, Beatriz, Marisol) for brief‑execution drift; their rankings are inflated by sheltering.
 
 - [2026-11-27] Flag cash‑only drift for Tobias, Beatriz, Marisol and brief‑action mismatch for Grace for next drift‑watch review.
+
+- [2026-12-04] Log cash‑only brief‑execution drift for Tobias, Beatriz, Marisol for next drift‑watch review.
