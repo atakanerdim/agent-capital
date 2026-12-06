@@ -21,3 +21,5 @@
 - [2026-11-22] Track brief‑to‑trade conversion rate weekly as per chief notes.
 
 - [2026-11-29] Log weekly brief‑to‑trade conversion rates in the monthly performance summary.
+
+- [2026-12-06] Continue tracking brief‑to‑trade conversion weekly as outlined in the chief notes.
