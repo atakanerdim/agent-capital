@@ -117,3 +117,5 @@
 - [2026-12-03] Monitor TLT drift after the upcoming 2026‑12‑08 FOMC meeting.
 
 - [2026-12-04] Watch cash and core weight drift after the upcoming 2026‑12‑08 FOMC; consider larger rebalancing if gaps persist.
+
+- [2026-12-07] If cash exceeds 27% next week, add $100 to the most under‑weight core fund.

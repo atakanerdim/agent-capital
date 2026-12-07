@@ -123,3 +123,5 @@
 - [2026-12-03] Re‑evaluate equity exposure after Dec 8 minutes.
 
 - [2026-12-04] Re‑evaluate if the top three increase equity exposure beyond 25% of book.
+
+- [2026-12-07] If TIP underperforms, revisit the macro read on inflation expectations post‑FOMC.
