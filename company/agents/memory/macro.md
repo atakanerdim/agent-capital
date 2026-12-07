@@ -121,3 +121,5 @@
 - [2026-12-03] If Dec 8 rates rise >25 bps, consider further cuts to long‑bond positions.
 
 - [2026-12-04] If the Dec 8 FOMC signals higher rates, consider further cuts to TIP and IEF.
+
+- [2026-12-07] Re‑evaluate XOM and CAT if WTI breaches $90 after the Dec 8 FOMC.

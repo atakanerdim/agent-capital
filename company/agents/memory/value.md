@@ -123,3 +123,5 @@
 - [2026-12-03] Re‑evaluate bond discounts after the 2026-12-08 FOMC meeting.
 
 - [2026-12-04] Re‑evaluate EMB discount after 30‑day trend.
+
+- [2026-12-07] Re‑evaluate HYG discount after next 30‑day trend; consider adding if still below cost and cap permits.
