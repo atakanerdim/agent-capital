@@ -125,3 +125,5 @@
 - [2026-12-04] 2026-12-04: priced 35/35, 4 order(s), 0 advisor(s) unreachable.
 
 - [2026-12-07] 2026-12-07: priced 35/35, 6 order(s), 0 advisor(s) unreachable.
+
+- [2026-12-08] 2026-12-08: priced 35/35, 3 order(s), 0 advisor(s) unreachable.

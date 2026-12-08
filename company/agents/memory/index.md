@@ -119,3 +119,5 @@
 - [2026-12-04] Watch cash and core weight drift after the upcoming 2026‑12‑08 FOMC; consider larger rebalancing if gaps persist.
 
 - [2026-12-07] If cash exceeds 27% next week, add $100 to the most under‑weight core fund.
+
+- [2026-12-08] Check post‑FOMC bond reaction; may need further tiny adjustments.

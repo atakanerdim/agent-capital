@@ -1,6 +1,6 @@
 {
  "advisor": "macro",
- "cash": 7131.99,
+ "cash": 7132.83,
  "positions": {
   "XOM": {
    "qty": 127.67498828,
@@ -42,5 +42,5 @@
  "opened": "2026-09-09",
  "currency": "USD",
  "last_traded": "2026-12-04",
- "carried_to": "2026-12-07"
+ "carried_to": "2026-12-08"
 }
