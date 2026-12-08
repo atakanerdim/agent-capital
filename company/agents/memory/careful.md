@@ -123,3 +123,5 @@
 - [2026-12-04] Check post‑FOMC spreads for any bond beating cash yield.
 
 - [2026-12-07] Re‑evaluate after 2026‑12‑08 FOMC for any bond spread over cash.
+
+- [2026-12-08] Re‑evaluate after FOMC minutes for any bond pricing gaps.

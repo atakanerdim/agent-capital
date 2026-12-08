@@ -125,3 +125,5 @@
 - [2026-12-04] Re‑evaluate EMB discount after 30‑day trend.
 
 - [2026-12-07] Re‑evaluate HYG discount after next 30‑day trend; consider adding if still below cost and cap permits.
+
+- [2026-12-08] Re‑evaluate HYG discount after post‑FOMC price move; consider rebalancing if cap frees up.
