@@ -125,3 +125,5 @@
 - [2026-12-07] Re‑evaluate after 2026‑12‑08 FOMC for any bond spread over cash.
 
 - [2026-12-08] Re‑evaluate after FOMC minutes for any bond pricing gaps.
+
+- [2026-12-09] Stay 100% cash post-FOMC until fixed-income yields offer a meaningful spread over the sweep rate.

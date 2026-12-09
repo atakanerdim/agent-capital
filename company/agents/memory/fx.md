@@ -127,3 +127,5 @@
 - [2026-12-07] Re‑evaluate FX positions after the Dec 8 FOMC results.
 
 - [2026-12-08] Re‑evaluate EURUSD and GBPUSD after FOMC minutes are published.
+
+- [2026-12-09] Assess USD response across major pairs following the conclusion of the Dec 8-9 FOMC meeting.

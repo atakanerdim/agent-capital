@@ -1,0 +1,593 @@
+{
+ "date": "2026-12-09",
+ "quotes": {
+  "AAPL": {
+   "close": 354.05,
+   "source": "yahoo",
+   "symbol": "AAPL",
+   "raw": 354.05,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:34+00:00",
+   "adjusted": "split_and_dividend",
+   "distributions": [
+    {
+     "ex_date": "2026-11-12",
+     "amount": 0.27
+    }
+   ],
+   "name": "Apple",
+   "class": "equity"
+  },
+  "MSFT": {
+   "close": 476.88,
+   "source": "yahoo",
+   "symbol": "MSFT",
+   "raw": 476.88,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:34+00:00",
+   "adjusted": "split_and_dividend",
+   "distributions": [
+    {
+     "ex_date": "2026-11-19",
+     "amount": 0.98
+    }
+   ],
+   "name": "Microsoft",
+   "class": "equity"
+  },
+  "NVDA": {
+   "close": 129.86,
+   "source": "yahoo",
+   "symbol": "NVDA",
+   "raw": 129.86,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:34+00:00",
+   "adjusted": "split_and_dividend",
+   "distributions": [
+    {
+     "ex_date": "2026-12-02",
+     "amount": 0.25
+    }
+   ],
+   "name": "NVIDIA",
+   "class": "equity"
+  },
+  "AMZN": {
+   "close": 259.43,
+   "source": "yahoo",
+   "symbol": "AMZN",
+   "raw": 259.43,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:34+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Amazon",
+   "class": "equity"
+  },
+  "GOOGL": {
+   "close": 284.55,
+   "source": "yahoo",
+   "symbol": "GOOGL",
+   "raw": 284.55,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:34+00:00",
+   "adjusted": "split_and_dividend",
+   "distributions": [
+    {
+     "ex_date": "2026-12-07",
+     "amount": 0.22
+    }
+   ],
+   "name": "Alphabet",
+   "class": "equity"
+  },
+  "META": {
+   "close": 660.62,
+   "source": "yahoo",
+   "symbol": "META",
+   "raw": 660.62,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:34+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Meta Platforms",
+   "class": "equity"
+  },
+  "TSLA": {
+   "close": 364.7,
+   "source": "yahoo",
+   "symbol": "TSLA",
+   "raw": 364.7,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:35+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Tesla",
+   "class": "equity"
+  },
+  "JPM": {
+   "close": 311.53,
+   "source": "yahoo",
+   "symbol": "JPM",
+   "raw": 311.53,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:35+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "JPMorgan Chase",
+   "class": "equity"
+  },
+  "XOM": {
+   "close": 162.74,
+   "source": "yahoo",
+   "symbol": "XOM",
+   "raw": 162.74,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:35+00:00",
+   "adjusted": "split_and_dividend",
+   "distributions": [
+    {
+     "ex_date": "2026-11-16",
+     "amount": 1.07
+    }
+   ],
+   "name": "Exxon Mobil",
+   "class": "equity"
+  },
+  "JNJ": {
+   "close": 267.84,
+   "source": "yahoo",
+   "symbol": "JNJ",
+   "raw": 267.84,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:35+00:00",
+   "adjusted": "split_and_dividend",
+   "distributions": [
+    {
+     "ex_date": "2026-11-24",
+     "amount": 1.34
+    }
+   ],
+   "name": "Johnson & Johnson",
+   "class": "equity"
+  },
+  "KO": {
+   "close": 97.05,
+   "source": "yahoo",
+   "symbol": "KO",
+   "raw": 97.05,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:35+00:00",
+   "adjusted": "split_and_dividend",
+   "distributions": [
+    {
+     "ex_date": "2026-12-01",
+     "amount": 0.53
+    }
+   ],
+   "name": "Coca-Cola",
+   "class": "equity"
+  },
+  "CAT": {
+   "close": 563.4,
+   "source": "yahoo",
+   "symbol": "CAT",
+   "raw": 563.4,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:35+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Caterpillar",
+   "class": "equity"
+  },
+  "SPY": {
+   "close": 724.36,
+   "source": "yahoo",
+   "symbol": "SPY",
+   "raw": 724.36,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:35+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "S&P 500",
+   "class": "fund"
+  },
+  "QQQ": {
+   "close": 649.73,
+   "source": "yahoo",
+   "symbol": "QQQ",
+   "raw": 649.73,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:35+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Nasdaq 100",
+   "class": "fund"
+  },
+  "IWM": {
+   "close": 270.49,
+   "source": "yahoo",
+   "symbol": "IWM",
+   "raw": 270.49,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:35+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "US small caps",
+   "class": "fund"
+  },
+  "EFA": {
+   "close": 101.55,
+   "source": "yahoo",
+   "symbol": "EFA",
+   "raw": 101.55,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:35+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Developed markets outside the US",
+   "class": "fund"
+  },
+  "EEM": {
+   "close": 58.42,
+   "source": "yahoo",
+   "symbol": "EEM",
+   "raw": 58.42,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:36+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Emerging markets",
+   "class": "fund"
+  },
+  "TLT": {
+   "close": 80.38,
+   "source": "yahoo",
+   "symbol": "TLT",
+   "raw": 80.38,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:36+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Long US government bonds",
+   "class": "bond"
+  },
+  "VNQ": {
+   "close": 95.93,
+   "source": "yahoo",
+   "symbol": "VNQ",
+   "raw": 95.93,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:36+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "US property",
+   "class": "property"
+  },
+  "XAUUSD": {
+   "close": 3795.8,
+   "source": "yahoo",
+   "symbol": "GC=F",
+   "raw": 3795.8,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-09",
+   "fetched_utc": "2026-12-09T00:58:36+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Gold, per ounce",
+   "class": "metal"
+  },
+  "XAGUSD": {
+   "close": 45.385,
+   "source": "yahoo",
+   "symbol": "SI=F",
+   "raw": 45.385,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-09",
+   "fetched_utc": "2026-12-09T00:58:36+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Silver, per ounce",
+   "class": "metal"
+  },
+  "WTI": {
+   "close": 82.08,
+   "source": "yahoo",
+   "symbol": "CL=F",
+   "raw": 82.08,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-09",
+   "fetched_utc": "2026-12-09T00:58:36+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Crude oil, WTI, per barrel",
+   "class": "commodity"
+  },
+  "EURUSD": {
+   "close": 1.084599,
+   "source": "frankfurter",
+   "symbol": "EUR",
+   "raw": 0.922,
+   "transform": {
+    "invert": true,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:36+00:00",
+   "adjusted": "none",
+   "name": "Euro",
+   "class": "fx"
+  },
+  "GBPUSD": {
+   "close": 1.299072,
+   "source": "frankfurter",
+   "symbol": "GBP",
+   "raw": 0.76978,
+   "transform": {
+    "invert": true,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:36+00:00",
+   "adjusted": "none",
+   "name": "British pound",
+   "class": "fx"
+  },
+  "JPYUSD": {
+   "close": 0.006224,
+   "source": "frankfurter",
+   "symbol": "JPY",
+   "raw": 160.66,
+   "transform": {
+    "invert": true,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:36+00:00",
+   "adjusted": "none",
+   "name": "Japanese yen",
+   "class": "fx"
+  },
+  "CHFUSD": {
+   "close": 1.169003,
+   "source": "frankfurter",
+   "symbol": "CHF",
+   "raw": 0.85543,
+   "transform": {
+    "invert": true,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:36+00:00",
+   "adjusted": "none",
+   "name": "Swiss franc",
+   "class": "fx"
+  },
+  "AUDUSD": {
+   "close": 0.657808,
+   "source": "frankfurter",
+   "symbol": "AUD",
+   "raw": 1.5202,
+   "transform": {
+    "invert": true,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:36+00:00",
+   "adjusted": "none",
+   "name": "Australian dollar",
+   "class": "fx"
+  },
+  "SHY": {
+   "close": 81.24,
+   "source": "yahoo",
+   "symbol": "SHY",
+   "raw": 81.24,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:36+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Short US government bonds, 1-3 years",
+   "class": "bond"
+  },
+  "IEF": {
+   "close": 90.87,
+   "source": "yahoo",
+   "symbol": "IEF",
+   "raw": 90.87,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:37+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Intermediate US government bonds, 7-10 years",
+   "class": "bond"
+  },
+  "TIP": {
+   "close": 104.34,
+   "source": "yahoo",
+   "symbol": "TIP",
+   "raw": 104.34,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:37+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "US inflation-linked government bonds",
+   "class": "bond"
+  },
+  "LQD": {
+   "close": 103.23,
+   "source": "yahoo",
+   "symbol": "LQD",
+   "raw": 103.23,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:37+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "US investment-grade corporate bonds",
+   "class": "bond"
+  },
+  "HYG": {
+   "close": 76.21,
+   "source": "yahoo",
+   "symbol": "HYG",
+   "raw": 76.21,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:37+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "US high-yield corporate bonds",
+   "class": "bond"
+  },
+  "EMB": {
+   "close": 90.13,
+   "source": "yahoo",
+   "symbol": "EMB",
+   "raw": 90.13,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:37+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Emerging-market sovereign eurobonds, in dollars",
+   "class": "bond"
+  },
+  "VNQI": {
+   "close": 42.96,
+   "source": "yahoo",
+   "symbol": "VNQI",
+   "raw": 42.96,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:37+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "Property outside the US",
+   "class": "property"
+  },
+  "REM": {
+   "close": 15.62,
+   "source": "yahoo",
+   "symbol": "REM",
+   "raw": 15.62,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:37+00:00",
+   "adjusted": "split_and_dividend",
+   "name": "US mortgage real estate",
+   "class": "property"
+  }
+ },
+ "short": [],
+ "covered": "35/35",
+ "snapshot_id": "fce795d16fa4",
+ "rates": {
+  "TBILL3M": {
+   "close": 4.247,
+   "source": "yahoo",
+   "symbol": "%5EIRX",
+   "raw": 4.247,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-08",
+   "fetched_utc": "2026-12-09T00:58:37+00:00",
+   "adjusted": "split_and_dividend",
+   "pct": 4.247,
+   "name": "US 13-week Treasury bill yield, percent"
+  }
+ },
+ "rates_short": []
+}

@@ -127,3 +127,5 @@
 - [2026-12-07] Watch next 5‑day window; rebuild metals if price stabilises.
 
 - [2026-12-08] Watch 5‑day combined metal price; consider rebuilding gold if it stabilises.
+
+- [2026-12-09] Monitor 5‑day combined gold‑silver price change after tomorrow's data.

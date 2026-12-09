@@ -127,3 +127,5 @@
 - [2026-12-07] If TIP underperforms, revisit the macro read on inflation expectations post‑FOMC.
 
 - [2026-12-08] Watch post‑FOMC bond yields; if TLT drops >2% consider adding IEF as a mid‑duration counter.
+
+- [2026-12-09] Monitor IEF vs TLT performance over the next month for yield‑curve flattening signals.
