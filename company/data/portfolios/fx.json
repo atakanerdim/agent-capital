@@ -1,6 +1,6 @@
 {
  "advisor": "fx",
- "cash": 100867.52,
+ "cash": 100879.38,
  "positions": {
   "EURUSD": {
    "qty": 0.00212339,
@@ -10,5 +10,5 @@
  "opened": "2026-09-09",
  "currency": "USD",
  "last_traded": "2026-11-18",
- "carried_to": "2026-12-08"
+ "carried_to": "2026-12-09"
 }

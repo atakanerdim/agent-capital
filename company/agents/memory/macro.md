@@ -125,3 +125,5 @@
 - [2026-12-07] Re‑evaluate XOM and CAT if WTI breaches $90 after the Dec 8 FOMC.
 
 - [2026-12-08] Watch post‑FOMC rate guidance and any WTI move above $85 for a possible shift to energy or longer bonds.
+
+- [2026-12-09] If WTI > $90, consider rebuilding XOM exposure.

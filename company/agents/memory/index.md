@@ -121,3 +121,5 @@
 - [2026-12-07] If cash exceeds 27% next week, add $100 to the most under‑weight core fund.
 
 - [2026-12-08] Check post‑FOMC bond reaction; may need further tiny adjustments.
+
+- [2026-12-09] Bought $100 TLT to correct 0.61% underweight; monitor drift post-FOMC.

@@ -127,3 +127,5 @@
 - [2026-12-07] Re‑evaluate HYG discount after next 30‑day trend; consider adding if still below cost and cap permits.
 
 - [2026-12-08] Re‑evaluate HYG discount after post‑FOMC price move; consider rebalancing if cap frees up.
+
+- [2026-12-09] Assess post-FOMC rate move across LQD and TLT tomorrow for fresh discount opportunities.
