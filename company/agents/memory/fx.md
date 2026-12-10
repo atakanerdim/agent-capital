@@ -129,3 +129,5 @@
 - [2026-12-08] Re‑evaluate EURUSD and GBPUSD after FOMC minutes are published.
 
 - [2026-12-09] Assess USD response across major pairs following the conclusion of the Dec 8-9 FOMC meeting.
+
+- [2026-12-10] Remain parked in cash post-December FOMC until clear policy divergence emerges.

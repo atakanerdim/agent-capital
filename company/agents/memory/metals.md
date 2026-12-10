@@ -129,3 +129,5 @@
 - [2026-12-08] Watch 5‑day combined metal price; consider rebuilding gold if it stabilises.
 
 - [2026-12-09] Monitor 5‑day combined gold‑silver price change after tomorrow's data.
+
+- [2026-12-10] If combined gold+silver price drops >5% in 5 days, trim at least 10% of portfolio immediately.

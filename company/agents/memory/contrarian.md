@@ -129,3 +129,5 @@
 - [2026-12-08] Watch post‑FOMC bond yields; if TLT drops >2% consider adding IEF as a mid‑duration counter.
 
 - [2026-12-09] Monitor IEF vs TLT performance over the next month for yield‑curve flattening signals.
+
+- [2026-12-10] Monitor TLT vs IEF performance over the next month for yield‑curve shifts.

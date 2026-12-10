@@ -123,3 +123,5 @@
 - [2026-12-08] Check post‑FOMC bond reaction; may need further tiny adjustments.
 
 - [2026-12-09] Bought $100 TLT to correct 0.61% underweight; monitor drift post-FOMC.
+
+- [2026-12-10] Monitor SPY weight; execute $100 buy if drift widens past 0.5%.
