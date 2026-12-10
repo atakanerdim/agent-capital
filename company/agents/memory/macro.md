@@ -127,3 +127,5 @@
 - [2026-12-08] Watch post‑FOMC rate guidance and any WTI move above $85 for a possible shift to energy or longer bonds.
 
 - [2026-12-09] If WTI > $90, consider rebuilding XOM exposure.
+
+- [2026-12-10] Check oil price and Fed guidance after next FOMC for potential bond or energy adjustments.

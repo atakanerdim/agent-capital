@@ -129,3 +129,5 @@
 - [2026-12-08] Re‑evaluate HYG discount after post‑FOMC price move; consider rebalancing if cap frees up.
 
 - [2026-12-09] Assess post-FOMC rate move across LQD and TLT tomorrow for fresh discount opportunities.
+
+- [2026-12-10] Evaluate LQD and TLT yields relative to the 4.24% cash hurdle before deploying new capital.
