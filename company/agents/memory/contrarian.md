@@ -131,3 +131,5 @@
 - [2026-12-09] Monitor IEF vs TLT performance over the next month for yield‑curve flattening signals.
 
 - [2026-12-10] Monitor TLT vs IEF performance over the next month for yield‑curve shifts.
+
+- [2026-12-11] Re‑evaluate silver exposure if TLT moves >2% after Dec 8 meeting.

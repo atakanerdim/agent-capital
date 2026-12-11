@@ -131,3 +131,5 @@
 - [2026-12-09] Assess USD response across major pairs following the conclusion of the Dec 8-9 FOMC meeting.
 
 - [2026-12-10] Remain parked in cash post-December FOMC until clear policy divergence emerges.
+
+- [2026-12-11] If USD shows clear strength or weakness, consider EURUSD or GBPUSD.

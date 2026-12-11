@@ -25,3 +25,5 @@
 - [2026-11-27] Flag cash‑only drift for Tobias, Beatriz, Marisol and brief‑action mismatch for Grace for next drift‑watch review.
 
 - [2026-12-04] Log cash‑only brief‑execution drift for Tobias, Beatriz, Marisol for next drift‑watch review.
+
+- [2026-12-11] Log cash‑only brief‑execution drift for Tobias, Marisol (and note Grace’s brief‑action mismatch) for next drift‑watch review.

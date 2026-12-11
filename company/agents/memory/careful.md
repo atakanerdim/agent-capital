@@ -129,3 +129,5 @@
 - [2026-12-09] Stay 100% cash post-FOMC until fixed-income yields offer a meaningful spread over the sweep rate.
 
 - [2026-12-10] Maintain 100% cash sweep while risk-adjusted yields fail to offer a clear spread over 4.24%.
+
+- [2026-12-11] Re‑evaluate after the 2026‑12‑08 FOMC for any bond offering a spread over cash.
