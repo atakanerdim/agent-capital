@@ -131,3 +131,5 @@
 - [2026-12-09] Assess post-FOMC rate move across LQD and TLT tomorrow for fresh discount opportunities.
 
 - [2026-12-10] Evaluate LQD and TLT yields relative to the 4.24% cash hurdle before deploying new capital.
+
+- [2026-12-11] Review property funds (VNQ, REM) against the 4.24% cash sweep hurdle next week.
