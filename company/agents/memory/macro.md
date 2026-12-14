@@ -131,3 +131,5 @@
 - [2026-12-10] Check oil price and Fed guidance after next FOMC for potential bond or energy adjustments.
 
 - [2026-12-11] If WTI climbs above $85, consider rebuilding XOM exposure.
+
+- [2026-12-14] Revisit XOM and CAT if WTI crosses $85 or if Dec 8 guidance signals higher rates.

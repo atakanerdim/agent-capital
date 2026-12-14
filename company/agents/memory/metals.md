@@ -133,3 +133,5 @@
 - [2026-12-10] If combined gold+silver price drops >5% in 5 days, trim at least 10% of portfolio immediately.
 
 - [2026-12-11] Metals at ~14% of book; cash earning 4.24%; stand pat pending clearer price base.
+
+- [2026-12-14] Metals at ~14.2% of book; cash sweep steady at 4.25%, no action required.
