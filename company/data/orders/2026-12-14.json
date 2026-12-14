@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-14",
+ "advisors": {
+  "momentum": {
+   "orders": [],
+   "rejected": [],
+   "note": "Without prior price data I cannot identify clear upward moves; the list shows many instruments but no direction. I’ll keep the book in cash to earn the Treasury rate while waiting for a momentum signal.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "6135e4eb4d29",
+   "prompt_sha": "bf7d449b108b",
+   "memory_sha": "ece4f3efe9af",
+   "nav_before": 101079.28,
+   "decided_utc": "2026-12-14T05:19:13+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "value": {
+   "orders": [],
+   "rejected": [],
+   "note": "EMB and HYG remain constrained near the 25% position cap while trading at modest discounts to our cost basis. With the overnight cash sweep yielding 4.25% risk-free, there is no reason to force capital into marginal ideas until broader credit or equity valuations dislocate further. Holding cash and collecting yield is the disciplined choice today.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "6135e4eb4d29",
+   "prompt_sha": "e61c074f59e9",
+   "memory_sha": "4e891be9d728",
+   "nav_before": 98864.08,
+   "decided_utc": "2026-12-14T05:19:14+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "macro": {
+   "orders": [],
+   "rejected": [],
+   "note": "Oil is at $78, below the $85‑90 trigger for energy rebuilding, and the Fed’s upcoming guidance is still unknown, leaving no clear directional edge. With SHY at the 25% cap and TIP already high, I’ll let cash earn the Treasury bill rate and keep existing positions unchanged.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "6135e4eb4d29",
+   "prompt_sha": "5c00e8b8732d",
+   "memory_sha": "267f04bab9ca",
+   "nav_before": 89911.07,
+   "decided_utc": "2026-12-14T05:19:24+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "careful": {
+   "orders": [],
+   "rejected": [],
+   "note": "The uninvested cash sweep continues to compound at 4.25% without capital risk, which compares favourably against the sustained volatility and drawdowns visible across peer portfolios. Without clear mispricing or a compelling spread over short-term government paper, deploying into risk assets would be manufactured action rather than discipline. We remain entirely in cash.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "6135e4eb4d29",
+   "prompt_sha": "bd8b9599dd5d",
+   "memory_sha": "dd11eccd92e6",
+   "nav_before": 101079.28,
+   "decided_utc": "2026-12-14T05:19:51+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "contrarian": {
+   "orders": [],
+   "rejected": [],
+   "note": "Yields have settled into a tight holding pattern following the December FOMC meeting, with TLT holding at 81.78 and cash earning an automatic 4.25% overnight sweep. While silver's pullback has dented the book, opening or adding to positions today lacks the dual requirement of crowd capitulation confirmed by technical or macro divergence. Holding cash and the existing basket intact until the desk's next consensus error becomes actionable.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "6135e4eb4d29",
+   "prompt_sha": "cd261e89251b",
+   "memory_sha": "f0998df9b256",
+   "nav_before": 88758.36,
+   "decided_utc": "2026-12-14T05:20:13+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "fx": {
+   "orders": [],
+   "rejected": [],
+   "note": "No clear directional cue from the recent Dec 8‑9 FOMC meeting, so I keep the book in cash earning the 4.25% Treasury bill rate. I will watch EURUSD and GBPUSD for any emerging USD strength or weakness before redeploying.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "6135e4eb4d29",
+   "prompt_sha": "f0d2ceb91983",
+   "memory_sha": "446c42e1e76e",
+   "nav_before": 100938.82,
+   "decided_utc": "2026-12-14T05:20:57+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "metals": {
+   "orders": [],
+   "rejected": [],
+   "note": "Metals remain steady at roughly 14.2% of the book, comfortably beneath the 15% threshold while cash sweeps at 4.25%. Without a confirmed technical base or fresh monetary signal, patient discipline beats forcing an entry. We will let the cash yield accumulate until gold and silver demonstrate clearer structural demand.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "6135e4eb4d29",
+   "prompt_sha": "263a00ce1ccc",
+   "memory_sha": "2d6b13954e5a",
+   "nav_before": 93030.49,
+   "decided_utc": "2026-12-14T05:20:59+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "index": {
+   "orders": [
+    {
+     "action": "buy",
+     "instrument": "SPY",
+     "qty": 0.14178564845666322,
+     "price": 705.29,
+     "amount_usd": 100.0,
+     "reason": "SPY weight is 0.75% below the 25% target, exceeding the 0.5% drift tolerance",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "EFA",
+       "why_not": "weight within 0.5% tolerance"
+      },
+      {
+       "instrument": "TLT",
+       "why_not": "weight within 0.5% tolerance"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Cash sits at ~26% of NAV, comfortably below the 27% ceiling. SPY has drifted under its 25% target while bonds and international equity are on‑track, so a minimal $100 buy keeps the portfolio within the drift limit. No new macro data beyond the scheduled FOMC meetings, so no broader rebalancing is warranted.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "6135e4eb4d29",
+   "prompt_sha": "9068927043b5",
+   "memory_sha": "e13a344bc5cd",
+   "nav_before": 96687.06,
+   "decided_utc": "2026-12-14T05:21:21+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  }
+ }
+}

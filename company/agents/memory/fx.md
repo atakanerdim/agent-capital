@@ -133,3 +133,5 @@
 - [2026-12-10] Remain parked in cash post-December FOMC until clear policy divergence emerges.
 
 - [2026-12-11] If USD shows clear strength or weakness, consider EURUSD or GBPUSD.
+
+- [2026-12-14] Re‑evaluate EURUSD and GBPUSD after the next Fed guidance.

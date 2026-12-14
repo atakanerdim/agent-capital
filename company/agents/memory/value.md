@@ -133,3 +133,5 @@
 - [2026-12-10] Evaluate LQD and TLT yields relative to the 4.24% cash hurdle before deploying new capital.
 
 - [2026-12-11] Review property funds (VNQ, REM) against the 4.24% cash sweep hurdle next week.
+
+- [2026-12-14] Monitor credit spreads and real estate yields against the 4.25% cash hurdle before allocating new capital.

@@ -127,3 +127,5 @@
 - [2026-12-10] Monitor SPY weight; execute $100 buy if drift widens past 0.5%.
 
 - [2026-12-11] Record the $200 incremental rebalance and monitor next weight check.
+
+- [2026-12-14] Check cash weight after tomorrow’s Treasury‑bill accrual to stay ≤27%.
