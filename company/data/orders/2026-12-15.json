@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-15",
+ "advisors": {
+  "momentum": {
+   "orders": [],
+   "rejected": [],
+   "note": "No clear momentum signal without prior price data; cash yields 4.26% risk‑free rate. I will stay in cash until a trend emerges.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "9d1cfd983f63",
+   "prompt_sha": "bf7d449b108b",
+   "memory_sha": "a4bdd915555b",
+   "nav_before": 101091.2,
+   "decided_utc": "2026-12-15T02:11:31+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "value": {
+   "orders": [],
+   "rejected": [],
+   "note": "Uninvested cash continues to compound cleanly at 4.26% while both EMB and HYG sit right at their 25% risk caps. Neither credit position warrants selling at a modest paper discount, and nothing else on the board is showing the kind of historical cheapness required to beat the risk-free hurdle. Doing nothing remains the disciplined move.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "9d1cfd983f63",
+   "prompt_sha": "e61c074f59e9",
+   "memory_sha": "814f66b00bf9",
+   "nav_before": 98866.22,
+   "decided_utc": "2026-12-15T02:11:32+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "macro": {
+   "orders": [
+    {
+     "action": "sell",
+     "instrument": "SHY",
+     "qty": 1.2277470841006752,
+     "price": 81.45,
+     "amount_usd": 100.0,
+     "reason": "Stay under the 25% portfolio cap for any single holding",
+     "conviction": 0.8,
+     "horizon_days": 1,
+     "considered": []
+    }
+   ],
+   "rejected": [],
+   "note": "WTI is at $77, well below our $85‑$90 trigger, so no energy addition today. With rates uncertain after the Dec 8 FOMC, we keep duration exposure but must trim SHY to meet the 25% limit.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "9d1cfd983f63",
+   "prompt_sha": "5c00e8b8732d",
+   "memory_sha": "c7a58d43458f",
+   "nav_before": 89742.96,
+   "decided_utc": "2026-12-15T02:12:13+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "careful": {
+   "orders": [],
+   "rejected": [],
+   "note": "Uninvested cash earning 4.26% risk-free remains the optimal stance while duration and equity risk premia fail to justify capital risk. With market benchmarks showing double-digit drawdowns across the desk, maintaining zero exposure protects the book while compounding steady interest. I will stay entirely in cash until an undeniable margin of safety emerges.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "9d1cfd983f63",
+   "prompt_sha": "bd8b9599dd5d",
+   "memory_sha": "361361f5bd8d",
+   "nav_before": 101091.2,
+   "decided_utc": "2026-12-15T02:12:17+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "contrarian": {
+   "orders": [],
+   "rejected": [],
+   "note": "The market is awaiting the Dec 7‑8 FOMC meeting; Treasury yields have slipped modestly, lifting TLT and TIP, while silver remains sharply depressed. With the crowd likely still favouring equities and inflation‑linked bonds, I stay in cash and maintain my current contrarian bond and metal positions, waiting for a clearer signal.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "9d1cfd983f63",
+   "prompt_sha": "cd261e89251b",
+   "memory_sha": "eaa0a7c3993e",
+   "nav_before": 88240.9,
+   "decided_utc": "2026-12-15T02:13:17+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "fx": {
+   "orders": [],
+   "rejected": [],
+   "note": "After the Dec 8‑9 FOMC meeting there is still no clear USD direction, and no fresh data to justify a bias. With cash earning the 4.26% T‑bill rate, I prefer to stay parked until policy divergence emerges.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "9d1cfd983f63",
+   "prompt_sha": "f0d2ceb91983",
+   "memory_sha": "8df5d289240e",
+   "nav_before": 100950.72,
+   "decided_utc": "2026-12-15T02:13:19+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "metals": {
+   "orders": [],
+   "rejected": [],
+   "note": "Metals exposure stands at approximately 14% of NAV, safely beneath the 15% threshold following earlier risk management trims. With cash sweeping at 4.26% overnight and precious metal prices trading quietly without an established floor, standing pat is the prudent move.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "9d1cfd983f63",
+   "prompt_sha": "263a00ce1ccc",
+   "memory_sha": "1ab12f2ba85f",
+   "nav_before": 92895.72,
+   "decided_utc": "2026-12-15T02:16:06+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "index": {
+   "orders": [
+    {
+     "action": "buy",
+     "instrument": "SPY",
+     "qty": 0.14338356537573665,
+     "price": 697.43,
+     "amount_usd": 100.0,
+     "reason": "SPY is the most under‑weight core fund (>0.5% below target) and buying $100 nudges it toward the 25% target without breaching the single‑asset cap",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "EFA",
+       "why_not": "under‑weight but less than SPY"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Cash sits at about 26% of NAV, comfortably below the 27% ceiling. SPY and EFA are both under their 25% targets, with SPY the larger deviation, so a small $100 purchase corrects the drift while keeping cash in the safe Treasury‑bill buffer.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "9d1cfd983f63",
+   "prompt_sha": "9068927043b5",
+   "memory_sha": "84d608a90cc1",
+   "nav_before": 96374.95,
+   "decided_utc": "2026-12-15T02:16:52+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  }
+ }
+}

@@ -135,3 +135,5 @@
 - [2026-12-11] If USD shows clear strength or weakness, consider EURUSD or GBPUSD.
 
 - [2026-12-14] Re‑evaluate EURUSD and GBPUSD after the next Fed guidance.
+
+- [2026-12-15] Reassess EURUSD and GBPUSD after next Fed guidance release

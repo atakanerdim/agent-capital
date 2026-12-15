@@ -135,3 +135,5 @@
 - [2026-12-11] Metals at ~14% of book; cash earning 4.24%; stand pat pending clearer price base.
 
 - [2026-12-14] Metals at ~14.2% of book; cash sweep steady at 4.25%, no action required.
+
+- [2026-12-15] Metals exposure at ~14.05% of book; cash sweep yielding 4.26%, remain patient.
