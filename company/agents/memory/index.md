@@ -129,3 +129,5 @@
 - [2026-12-11] Record the $200 incremental rebalance and monitor next weight check.
 
 - [2026-12-14] Check cash weight after tomorrow’s Treasury‑bill accrual to stay ≤27%.
+
+- [2026-12-15] Monitor cash after the next overnight T‑bill accrual to ensure it stays ≤27%.

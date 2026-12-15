@@ -1,10 +1,10 @@
 {
  "advisor": "index",
- "cash": 25095.31,
+ "cash": 24998.27,
  "positions": {
   "SPY": {
-   "qty": 33.38872324,
-   "cost": 25402.97
+   "qty": 33.53210681,
+   "cost": 25502.97
   },
   "EFA": {
    "qty": 240.90910309,
@@ -17,6 +17,6 @@
  },
  "opened": "2026-09-09",
  "currency": "USD",
- "last_traded": "2026-12-14",
- "carried_to": "2026-12-14"
+ "last_traded": "2026-12-15",
+ "carried_to": "2026-12-15"
 }

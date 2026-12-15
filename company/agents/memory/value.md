@@ -135,3 +135,5 @@
 - [2026-12-11] Review property funds (VNQ, REM) against the 4.24% cash sweep hurdle next week.
 
 - [2026-12-14] Monitor credit spreads and real estate yields against the 4.25% cash hurdle before allocating new capital.
+
+- [2026-12-15] Both EMB and HYG remain capped near 25%; keep cash in sweep until an unambiguous discount emerges elsewhere.
