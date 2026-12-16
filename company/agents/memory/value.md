@@ -137,3 +137,5 @@
 - [2026-12-14] Monitor credit spreads and real estate yields against the 4.25% cash hurdle before allocating new capital.
 
 - [2026-12-15] Both EMB and HYG remain capped near 25%; keep cash in sweep until an unambiguous discount emerges elsewhere.
+
+- [2026-12-16] Monitor post‑FOMC bond price moves for new discount opportunities.

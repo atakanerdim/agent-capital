@@ -483,6 +483,13 @@
    "cash": 101091.2,
    "invested": 0.0,
    "unpriced": []
+  },
+  {
+   "date": "2026-12-16",
+   "nav": 101103.17,
+   "cash": 101103.17,
+   "invested": 0.0,
+   "unpriced": []
   }
  ]
 }

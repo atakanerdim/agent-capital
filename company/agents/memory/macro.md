@@ -135,3 +135,5 @@
 - [2026-12-14] Revisit XOM and CAT if WTI crosses $85 or if Dec 8 guidance signals higher rates.
 
 - [2026-12-15] Monitor WTI crossing $85 for a possible XOM rebuild.
+
+- [2026-12-16] Re‑evaluate after Dec 8 FOMC and if WTI > $85.

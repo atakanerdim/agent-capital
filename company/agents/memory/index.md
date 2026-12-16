@@ -131,3 +131,5 @@
 - [2026-12-14] Check cash weight after tomorrow’s Treasury‑bill accrual to stay ≤27%.
 
 - [2026-12-15] Monitor cash after the next overnight T‑bill accrual to ensure it stays ≤27%.
+
+- [2026-12-16] Trimmed $100 TLT to address 25.6% cap drift; monitor core weights and cash.
