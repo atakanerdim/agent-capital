@@ -135,3 +135,5 @@
 - [2026-12-14] Remain 100% in cash sweep until fixed-income yields offer a clear margin of safety over 4.25%.
 
 - [2026-12-15] Stay 100% in cash sweep while risk-free yield provides superior risk-adjusted preservation.
+
+- [2026-12-16] Hold 100% cash sweep while risk-free yield reliably out-protects market volatility.
