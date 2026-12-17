@@ -139,3 +139,5 @@
 - [2026-12-15] Metals exposure at ~14.05% of book; cash sweep yielding 4.26%, remain patient.
 
 - [2026-12-16] Metals allocation steady at ~14.06%; uninvested cash earning 4.27%, maintain patience.
+
+- [2026-12-17] Re‑check 5‑day combined gold‑silver price change tomorrow.

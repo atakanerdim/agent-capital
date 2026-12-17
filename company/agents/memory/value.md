@@ -139,3 +139,5 @@
 - [2026-12-15] Both EMB and HYG remain capped near 25%; keep cash in sweep until an unambiguous discount emerges elsewhere.
 
 - [2026-12-16] Monitor post‑FOMC bond price moves for new discount opportunities.
+
+- [2026-12-17] Track 30‑day EMB/HYG price trends to see if discounts persist.

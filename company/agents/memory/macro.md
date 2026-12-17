@@ -137,3 +137,5 @@
 - [2026-12-15] Monitor WTI crossing $85 for a possible XOM rebuild.
 
 - [2026-12-16] Re‑evaluate after Dec 8 FOMC and if WTI > $85.
+
+- [2026-12-17] If WTI > $85, consider rebuilding XOM up to 25% of book.

@@ -137,3 +137,5 @@
 - [2026-12-14] Watch for silver stabilizing above $42 and Treasury yield divergence before deploying reserve cash.
 
 - [2026-12-16] Monitor WTI; if it breaches $85 consider adding more
+
+- [2026-12-17] Track corporate bond spread data after the next Fed minutes for further allocation decisions.
