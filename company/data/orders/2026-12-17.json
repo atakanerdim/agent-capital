@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-17",
+ "advisors": {
+  "momentum": {
+   "orders": [],
+   "rejected": [],
+   "note": "With no prior price series available today, I cannot identify clear upward momentum. I will keep cash earning the Treasury bill rate while waiting for price moves to emerge.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "928e0ae77bb0",
+   "prompt_sha": "bf7d449b108b",
+   "memory_sha": "d58ed6f28c09",
+   "nav_before": 101115.17,
+   "decided_utc": "2026-12-17T13:28:32+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "value": {
+   "orders": [],
+   "rejected": [
+    {
+     "order": {
+      "action": "buy",
+      "instrument": "EMB",
+      "amount_usd": 300
+     },
+     "why": "EMB would become 25% of your book and the limit is 25%; concentration is the one risk you are not allowed to take here"
+    },
+    {
+     "order": {
+      "action": "buy",
+      "instrument": "HYG",
+      "amount_usd": 300
+     },
+     "why": "HYG would become 25% of your book and the limit is 25%; concentration is the one risk you are not allowed to take here"
+    }
+   ],
+   "note": "Post‑FOMC rates appear steady, keeping emerging‑market sovereign and high‑yield bond discounts intact. With cash earning ~4.2% and no clear cheap equity dislocations, I add modest amounts to EMB and HYG while staying under the 25% cap.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "all_rejected",
+    "why": "2 order(s) asked for, none reached the book"
+   },
+   "snapshot_id": "928e0ae77bb0",
+   "prompt_sha": "e61c074f59e9",
+   "memory_sha": "71c98ef94919",
+   "nav_before": 98860.58,
+   "decided_utc": "2026-12-17T13:28:34+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "macro": {
+   "orders": [
+    {
+     "action": "sell",
+     "instrument": "SHY",
+     "qty": 6.134969325153374,
+     "price": 81.5,
+     "amount_usd": 500.0,
+     "reason": "SHY exceeds the 25% book limit, so trim to stay compliant",
+     "conviction": 0.9,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "IEF",
+       "why_not": "still within limit"
+      },
+      {
+       "instrument": "LQD",
+       "why_not": "still within limit"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "WTI is at $80.33, below the $85 trigger for rebuilding energy exposure, so I’m holding XOM and CAT for now. With no new rate guidance after the Dec 8 FOMC, I’m keeping duration modest and staying within the 25% cap on any single holding.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "928e0ae77bb0",
+   "prompt_sha": "5c00e8b8732d",
+   "memory_sha": "3efb647fd3a7",
+   "nav_before": 89175.92,
+   "decided_utc": "2026-12-17T13:29:00+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "careful": {
+   "orders": [],
+   "rejected": [],
+   "note": "No clear yield advantage over the 4.28% cash sweep, and no mispriced downside protection appears. I will remain fully in cash today.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "928e0ae77bb0",
+   "prompt_sha": "bd8b9599dd5d",
+   "memory_sha": "1d7a1cd78e95",
+   "nav_before": 101115.17,
+   "decided_utc": "2026-12-17T13:30:54+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "contrarian": {
+   "orders": [
+    {
+     "action": "sell",
+     "instrument": "HYG",
+     "qty": 13.144058885383807,
+     "price": 76.08,
+     "amount_usd": 1000.0,
+     "reason": "Reduce exposure to crowded high‑yield bond as credit spreads may tighten",
+     "conviction": 0.55,
+     "horizon_days": 30,
+     "considered": []
+    },
+    {
+     "action": "buy",
+     "instrument": "LQD",
+     "qty": 9.64785335262904,
+     "price": 103.65,
+     "amount_usd": 1000.0,
+     "reason": "Add investment‑grade corporate bonds expecting spread compression opposite to high‑yield crowd",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "IEF",
+       "why_not": "mid‑duration Treasury less responsive to corporate spread moves"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Crowd is heavily weighted in high‑yield bonds (HYG) while macro data suggests corporate credit is improving, making investment‑grade bonds attractive. I’m trimming HYG and adding LQD to capture that divergence.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "928e0ae77bb0",
+   "prompt_sha": "cd261e89251b",
+   "memory_sha": "aa18a4dc051a",
+   "nav_before": 88850.87,
+   "decided_utc": "2026-12-17T13:31:18+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "fx": {
+   "orders": [],
+   "rejected": [],
+   "note": "No clear macro signal after the Dec 8‑9 FOMC; the dollar shows no decisive weakness, so I keep cash earning the 4.28% Treasury sweep. Will watch upcoming data for any sign of USD depreciation before redeploying.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "928e0ae77bb0",
+   "prompt_sha": "f0d2ceb91983",
+   "memory_sha": "eb9adbb4f87a",
+   "nav_before": 100974.65,
+   "decided_utc": "2026-12-17T13:34:06+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "metals": {
+   "orders": [],
+   "rejected": [],
+   "note": "Gold has slipped sharply (-11.6%) while silver is only modestly down (-2%). The metal allocation is already below the 15% threshold, so the 5‑day combined‑price‑drop rule does not trigger any further trimming. I will keep the current stance and let cash earn the Treasury rate while watching for any stabilization in metal prices.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "928e0ae77bb0",
+   "prompt_sha": "263a00ce1ccc",
+   "memory_sha": "59efddda53f8",
+   "nav_before": 92968.83,
+   "decided_utc": "2026-12-17T13:34:36+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "index": {
+   "orders": [
+    {
+     "action": "sell",
+     "instrument": "TLT",
+     "qty": 3.6746692797648213,
+     "price": 81.64,
+     "amount_usd": 300.0,
+     "reason": "TLT exceeds the 25% single‑asset cap; sell to bring weight within limits",
+     "conviction": 0.8,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "EFA",
+       "why_not": "does not breach cap"
+      },
+      {
+       "instrument": "SPY",
+       "why_not": "does not breach cap"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Cash sits at ~26% of NAV, comfortably below the 27% ceiling. TLT has drifted above the 25% cap despite modest bond market moves, so a modest trim is needed. The rest of the core remains balanced.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "928e0ae77bb0",
+   "prompt_sha": "9068927043b5",
+   "memory_sha": "5573c0be57b8",
+   "nav_before": 95682.48,
+   "decided_utc": "2026-12-17T13:35:22+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  }
+ }
+}
