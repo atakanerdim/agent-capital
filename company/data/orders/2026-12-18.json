@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-18",
+ "advisors": {
+  "momentum": {
+   "orders": [],
+   "rejected": [],
+   "note": "Without prior price series I cannot identify any upward momentum today. All instruments are at a single snapshot, so I stay in cash and let the Treasury bill yield accrue.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "38d741d810c8",
+   "prompt_sha": "bf7d449b108b",
+   "memory_sha": "5cf5eb480ffd",
+   "nav_before": 101127.18,
+   "decided_utc": "2026-12-18T13:01:08+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "value": {
+   "orders": [],
+   "rejected": [],
+   "note": "Both EMB and HYG remain modestly discounted but are at the 25% concentration cap, and other bonds and equities show no clear price dislocation relative to their recent history. With cash earning a solid 4.28% on the Treasury sweep and no unambiguous cheap opportunities, I will keep the cash idle for now.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "38d741d810c8",
+   "prompt_sha": "e61c074f59e9",
+   "memory_sha": "4dfdbc2aa441",
+   "nav_before": 98905.38,
+   "decided_utc": "2026-12-18T13:01:09+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "macro": {
+   "orders": [],
+   "rejected": [],
+   "note": "WTI remains near $80, below the $85 level that would prompt an energy rebuild, and the bond market shows little directional shift; SHY is close to the 25% cap while TIP still holds a sizable inflation‑linked position. I will keep the current allocation and let cash earn the 4.28% T‑bill rate.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "38d741d810c8",
+   "prompt_sha": "5c00e8b8732d",
+   "memory_sha": "78d6a6f2ad48",
+   "nav_before": 89787.45,
+   "decided_utc": "2026-12-18T13:01:33+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "careful": {
+   "orders": [],
+   "rejected": [],
+   "note": "Cash continues to earn the 4.28% Treasury bill rate, which remains the safest return available given the lack of clear yield advantage in any listed bond or fund. With no evident mispricing or spread over cash, I keep the book fully in cash today.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "38d741d810c8",
+   "prompt_sha": "bd8b9599dd5d",
+   "memory_sha": "7c14474dd498",
+   "nav_before": 101127.18,
+   "decided_utc": "2026-12-18T13:02:53+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "contrarian": {
+   "orders": [
+    {
+     "action": "sell",
+     "instrument": "VNQ",
+     "qty": 53.96653112292775,
+     "price": 95.91,
+     "amount_usd": 5175.93,
+     "reason": "Property funds are crowded and higher yields pressure REITs",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "SPY",
+       "why_not": "Equity exposure already high among peers"
+      },
+      {
+       "instrument": "EEM",
+       "why_not": "Emerging markets already represented via EMB"
+      }
+     ]
+    }
+   ],
+   "rejected": [
+    {
+     "order": {
+      "action": "buy",
+      "instrument": "WTI",
+      "amount_usd": 5000
+     },
+     "why": "you already hold 12 instruments, which is the limit; sell something before buying something new"
+    }
+   ],
+   "note": "Yield curve is steepening, hurting property and boosting commodity demand. I’m trimming the crowded VNQ position and adding oil as a contrarian play.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "38d741d810c8",
+   "prompt_sha": "cd261e89251b",
+   "memory_sha": "437325d051f7",
+   "nav_before": 88495.8,
+   "decided_utc": "2026-12-18T13:04:45+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "fx": {
+   "orders": [],
+   "rejected": [],
+   "note": "No new Fed guidance has been released since the Dec 8‑9 FOMC meeting, so the dollar’s direction remains unclear. With cash earning the 4.28% Treasury‑bill rate, I’ll keep the book in cash until a clear policy signal appears.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "38d741d810c8",
+   "prompt_sha": "f0d2ceb91983",
+   "memory_sha": "afd2acc03423",
+   "nav_before": 100986.64,
+   "decided_utc": "2026-12-18T13:05:13+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "metals": {
+   "orders": [],
+   "rejected": [],
+   "note": "Gold and silver have both declined, with gold down about 12% since purchase and silver about 4%, keeping metal exposure near 14% of the book. No 5‑day combined price drop >5% has been identified, so the forced‑trim rule does not apply. I will hold the current metal position and let cash earn the Treasury rate while monitoring the next 5‑day window.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "38d741d810c8",
+   "prompt_sha": "263a00ce1ccc",
+   "memory_sha": "4300867ae15f",
+   "nav_before": 92877.33,
+   "decided_utc": "2026-12-18T13:06:35+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "index": {
+   "orders": [
+    {
+     "action": "buy",
+     "instrument": "EFA",
+     "qty": 1.027326895418122,
+     "price": 97.34,
+     "amount_usd": 100.0,
+     "reason": "EFA weight is >0.5% under target",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "TLT",
+       "why_not": "still underweight but less than EFA"
+      },
+      {
+       "instrument": "SPY",
+       "why_not": "weight within 0.5% tolerance"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Cash sits at 26.3% of NAV, comfortably below the 27% ceiling. Both EFA and TLT remain under their 25% targets, with EFA the furthest out, so a modest buy nudges the portfolio back toward balance. No new macro data beyond the scheduled FOMC calendar, so no broader shift is warranted.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "38d741d810c8",
+   "prompt_sha": "9068927043b5",
+   "memory_sha": "24e44941dee3",
+   "nav_before": 96548.58,
+   "decided_utc": "2026-12-18T13:09:22+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  }
+ }
+}

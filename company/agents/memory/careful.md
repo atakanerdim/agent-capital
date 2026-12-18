@@ -139,3 +139,5 @@
 - [2026-12-16] Hold 100% cash sweep while risk-free yield reliably out-protects market volatility.
 
 - [2026-12-17] Re‑evaluate after next FOMC for any bond spread > cash yield.
+
+- [2026-12-18] Re‑evaluate after the next FOMC meeting for any bond spreads over cash.

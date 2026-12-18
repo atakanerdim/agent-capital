@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-18",
+ "rates": {
+  "TBILL3M": {
+   "close": 4.28,
+   "source": "yahoo",
+   "symbol": "%5EIRX",
+   "raw": 4.28,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-17",
+   "fetched_utc": "2026-12-18T13:00:22+00:00",
+   "adjusted": "split_and_dividend",
+   "pct": 4.28,
+   "name": "US 13-week Treasury bill yield, percent"
+  }
+ },
+ "books": {
+  "momentum": {
+   "since": "2026-12-17",
+   "date": "2026-12-18",
+   "days": 1,
+   "cash_before": 101115.17,
+   "rate_pct": 4.275,
+   "rate_from": "since",
+   "interest": 12.01,
+   "distributions": [],
+   "credited": 12.01
+  },
+  "value": {
+   "since": "2026-12-17",
+   "date": "2026-12-18",
+   "days": 1,
+   "cash_before": 49653.44,
+   "rate_pct": 4.275,
+   "rate_from": "since",
+   "interest": 5.9,
+   "distributions": [],
+   "credited": 5.9
+  },
+  "macro": {
+   "since": "2026-12-17",
+   "date": "2026-12-18",
+   "days": 1,
+   "cash_before": 4737.6,
+   "rate_pct": 4.275,
+   "rate_from": "since",
+   "interest": 0.56,
+   "distributions": [],
+   "credited": 0.56
+  },
+  "careful": {
+   "since": "2026-12-17",
+   "date": "2026-12-18",
+   "days": 1,
+   "cash_before": 101115.17,
+   "rate_pct": 4.275,
+   "rate_from": "since",
+   "interest": 12.01,
+   "distributions": [],
+   "credited": 12.01
+  },
+  "contrarian": {
+   "since": "2026-12-17",
+   "date": "2026-12-18",
+   "days": 1,
+   "cash_before": 51336.15,
+   "rate_pct": 4.275,
+   "rate_from": "since",
+   "interest": 6.1,
+   "distributions": [],
+   "credited": 6.1
+  },
+  "fx": {
+   "since": "2026-12-17",
+   "date": "2026-12-18",
+   "days": 1,
+   "cash_before": 100974.65,
+   "rate_pct": 4.275,
+   "rate_from": "since",
+   "interest": 11.99,
+   "distributions": [],
+   "credited": 11.99
+  },
+  "metals": {
+   "since": "2026-12-17",
+   "date": "2026-12-18",
+   "days": 1,
+   "cash_before": 79866.84,
+   "rate_pct": 4.275,
+   "rate_from": "since",
+   "interest": 9.48,
+   "distributions": [],
+   "credited": 9.48
+  },
+  "index": {
+   "since": "2026-12-17",
+   "date": "2026-12-18",
+   "days": 1,
+   "cash_before": 25404.21,
+   "rate_pct": 4.275,
+   "rate_from": "since",
+   "interest": 3.02,
+   "distributions": [],
+   "credited": 3.02
+  },
+  "benchmark": {
+   "since": "2026-12-17",
+   "date": "2026-12-18",
+   "days": 1,
+   "cash_before": 154.14,
+   "rate_pct": 4.275,
+   "rate_from": "since",
+   "interest": 0.02,
+   "distributions": [],
+   "credited": 0.02
+  }
+ }
+}

@@ -135,3 +135,5 @@
 - [2026-12-16] Trimmed $100 TLT to address 25.6% cap drift; monitor core weights and cash.
 
 - [2026-12-17] Re‑check cash weight after tomorrow’s T‑bill accrual.
+
+- [2026-12-18] Monitor whether $100 nudges keep EFA/TLT within 0.5% after next valuation.

@@ -141,3 +141,5 @@
 - [2026-12-16] Metals allocation steady at ~14.06%; uninvested cash earning 4.27%, maintain patience.
 
 - [2026-12-17] Re‑check 5‑day combined gold‑silver price change tomorrow.
+
+- [2026-12-18] Re‑check 5‑day combined gold‑silver move tomorrow; consider modest rebuild if price stabilises.

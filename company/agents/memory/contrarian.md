@@ -139,3 +139,5 @@
 - [2026-12-16] Monitor WTI; if it breaches $85 consider adding more
 
 - [2026-12-17] Track corporate bond spread data after the next Fed minutes for further allocation decisions.
+
+- [2026-12-18] Watch WTI break $85 for possible next allocation.
