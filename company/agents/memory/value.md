@@ -141,3 +141,5 @@
 - [2026-12-16] Monitor post‑FOMC bond price moves for new discount opportunities.
 
 - [2026-12-17] Track 30‑day EMB/HYG price trends to see if discounts persist.
+
+- [2026-12-18] Re‑evaluate bond yields vs cash after the next FOMC meeting.

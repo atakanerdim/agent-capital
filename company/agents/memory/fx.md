@@ -141,3 +141,5 @@
 - [2026-12-16] Stay parked in cash sweep until rate expectations or macro data show clear dollar depreciation momentum.
 
 - [2026-12-17] Re‑evaluate FX if USD shows clear weakness or new Fed guidance emerges.
+
+- [2026-12-18] Reevaluate EURUSD and GBPUSD when Fed guidance is published.
