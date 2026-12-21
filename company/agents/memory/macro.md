@@ -141,3 +141,5 @@
 - [2026-12-17] If WTI > $85, consider rebuilding XOM up to 25% of book.
 
 - [2026-12-18] If WTI crosses $85, consider adding XOM up to 25% of book.
+
+- [2026-12-21] If WTI breaks $85, revisit energy exposure.

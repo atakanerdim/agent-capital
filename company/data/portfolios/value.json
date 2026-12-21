@@ -1,6 +1,6 @@
 {
  "advisor": "value",
- "cash": 49659.34,
+ "cash": 49939.12,
  "positions": {
   "HYG": {
    "qty": 322.69102394,
@@ -18,5 +18,5 @@
  "opened": "2026-09-09",
  "currency": "USD",
  "last_traded": "2026-12-04",
- "carried_to": "2026-12-18"
+ "carried_to": "2026-12-21"
 }

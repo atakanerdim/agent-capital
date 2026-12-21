@@ -143,3 +143,5 @@
 - [2026-12-17] Track 30‑day EMB/HYG price trends to see if discounts persist.
 
 - [2026-12-18] Re‑evaluate bond yields vs cash after the next FOMC meeting.
+
+- [2026-12-21] Re‑evaluate bond caps after the next FOMC meeting.

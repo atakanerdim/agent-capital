@@ -143,3 +143,5 @@
 - [2026-12-17] Re‑evaluate FX if USD shows clear weakness or new Fed guidance emerges.
 
 - [2026-12-18] Reevaluate EURUSD and GBPUSD when Fed guidance is published.
+
+- [2026-12-21] Check EURUSD and GBPUSD after Dec 8‑9 FOMC minutes.
