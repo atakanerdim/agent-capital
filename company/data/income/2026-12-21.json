@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-21",
+ "rates": {
+  "TBILL3M": {
+   "close": 4.307,
+   "source": "yahoo",
+   "symbol": "%5EIRX",
+   "raw": 4.307,
+   "transform": {
+    "invert": false,
+    "scale": 1.0
+   },
+   "asof": "2026-12-21",
+   "fetched_utc": "2026-12-21T15:47:06+00:00",
+   "adjusted": "split_and_dividend",
+   "pct": 4.307,
+   "name": "US 13-week Treasury bill yield, percent"
+  }
+ },
+ "books": {
+  "momentum": {
+   "since": "2026-12-18",
+   "date": "2026-12-21",
+   "days": 3,
+   "cash_before": 101127.18,
+   "rate_pct": 4.28,
+   "rate_from": "since",
+   "interest": 36.07,
+   "distributions": [],
+   "credited": 36.07
+  },
+  "value": {
+   "since": "2026-12-18",
+   "date": "2026-12-21",
+   "days": 3,
+   "cash_before": 49659.34,
+   "rate_pct": 4.28,
+   "rate_from": "since",
+   "interest": 17.71,
+   "distributions": [
+    {
+     "instrument": "EMB",
+     "ex_date": "2026-12-18",
+     "per_unit": 0.461,
+     "qty": 273.7674351,
+     "amount": 126.21
+    },
+    {
+     "instrument": "HYG",
+     "ex_date": "2026-12-18",
+     "per_unit": 0.421,
+     "qty": 322.69102394,
+     "amount": 135.85
+    },
+    {
+     "instrument": "TLT",
+     "ex_date": "2026-12-18",
+     "per_unit": 0.326,
+     "qty": 0.01600764,
+     "amount": 0.01
+    }
+   ],
+   "credited": 279.78
+  },
+  "macro": {
+   "since": "2026-12-18",
+   "date": "2026-12-21",
+   "days": 3,
+   "cash_before": 4738.16,
+   "rate_pct": 4.28,
+   "rate_from": "since",
+   "interest": 1.69,
+   "distributions": [
+    {
+     "instrument": "IEF",
+     "ex_date": "2026-12-18",
+     "per_unit": 0.334,
+     "qty": 86.7817365,
+     "amount": 28.99
+    },
+    {
+     "instrument": "LQD",
+     "ex_date": "2026-12-18",
+     "per_unit": 0.461,
+     "qty": 72.58069767,
+     "amount": 33.46
+    },
+    {
+     "instrument": "SHY",
+     "ex_date": "2026-12-18",
+     "per_unit": 0.266,
+     "qty": 268.98671605,
+     "amount": 71.55
+    },
+    {
+     "instrument": "SPY",
+     "ex_date": "2026-12-18",
+     "per_unit": 2.337,
+     "qty": 9.7199314,
+     "amount": 22.72
+    }
+   ],
+   "credited": 158.41
+  },
+  "careful": {
+   "since": "2026-12-18",
+   "date": "2026-12-21",
+   "days": 3,
+   "cash_before": 101127.18,
+   "rate_pct": 4.28,
+   "rate_from": "since",
+   "interest": 36.07,
+   "distributions": [],
+   "credited": 36.07
+  },
+  "contrarian": {
+   "since": "2026-12-18",
+   "date": "2026-12-21",
+   "days": 3,
+   "cash_before": 56518.18,
+   "rate_pct": 4.28,
+   "rate_from": "since",
+   "interest": 20.16,
+   "distributions": [
+    {
+     "instrument": "EMB",
+     "ex_date": "2026-12-18",
+     "per_unit": 0.461,
+     "qty": 0.69735816,
+     "amount": 0.32
+    },
+    {
+     "instrument": "HYG",
+     "ex_date": "2026-12-18",
+     "per_unit": 0.421,
+     "qty": 52.26158693,
+     "amount": 22.0
+    },
+    {
+     "instrument": "LQD",
+     "ex_date": "2026-12-18",
+     "per_unit": 0.461,
+     "qty": 9.64788523,
+     "amount": 4.45
+    },
+    {
+     "instrument": "TLT",
+     "ex_date": "2026-12-18",
+     "per_unit": 0.326,
+     "qty": 24.53686664,
+     "amount": 8.0
+    }
+   ],
+   "credited": 54.93
+  },
+  "fx": {
+   "since": "2026-12-18",
+   "date": "2026-12-21",
+   "days": 3,
+   "cash_before": 100986.64,
+   "rate_pct": 4.28,
+   "rate_from": "since",
+   "interest": 36.02,
+   "distributions": [],
+   "credited": 36.02
+  },
+  "metals": {
+   "since": "2026-12-18",
+   "date": "2026-12-21",
+   "days": 3,
+   "cash_before": 79876.32,
+   "rate_pct": 4.28,
+   "rate_from": "since",
+   "interest": 28.49,
+   "distributions": [],
+   "credited": 28.49
+  },
+  "index": {
+   "since": "2026-12-18",
+   "date": "2026-12-21",
+   "days": 3,
+   "cash_before": 25307.23,
+   "rate_pct": 4.28,
+   "rate_from": "since",
+   "interest": 9.03,
+   "distributions": [
+    {
+     "instrument": "SPY",
+     "ex_date": "2026-12-18",
+     "per_unit": 2.337,
+     "qty": 33.53210681,
+     "amount": 78.36
+    },
+    {
+     "instrument": "TLT",
+     "ex_date": "2026-12-18",
+     "per_unit": 0.326,
+     "qty": 292.59089443,
+     "amount": 95.38
+    }
+   ],
+   "credited": 182.77
+  },
+  "benchmark": {
+   "since": "2026-12-18",
+   "date": "2026-12-21",
+   "days": 3,
+   "cash_before": 154.16,
+   "rate_pct": 4.28,
+   "rate_from": "since",
+   "interest": 0.05,
+   "distributions": [
+    {
+     "instrument": "SPY",
+     "ex_date": "2026-12-18",
+     "per_unit": 2.337,
+     "qty": 4.85364498,
+     "amount": 11.34
+    },
+    {
+     "instrument": "TLT",
+     "ex_date": "2026-12-18",
+     "per_unit": 0.326,
+     "qty": 45.26643852,
+     "amount": 14.76
+    }
+   ],
+   "credited": 26.15
+  }
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-21",
+ "advisors": {
+  "momentum": {
+   "orders": [],
+   "rejected": [],
+   "note": "No instrument shows a clear upward move without prior price context, so I’m keeping the book in cash to capture the 4.31% Treasury bill return. I’ll revisit once I have a price series to identify momentum.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "800e169953c8",
+   "prompt_sha": "bf7d449b108b",
+   "memory_sha": "244dd6d1f3cc",
+   "nav_before": 101163.25,
+   "decided_utc": "2026-12-21T15:47:54+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "value": {
+   "orders": [],
+   "rejected": [],
+   "note": "Both EMB and HYG remain slightly discounted but are already near the 25% book cap, and no other instrument shows a clear price‑only discount relative to its own history. With cash earning 4.31% overnight, I’ll keep it idle for now.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "800e169953c8",
+   "prompt_sha": "e61c074f59e9",
+   "memory_sha": "2aa63f8c06ce",
+   "nav_before": 99028.31,
+   "decided_utc": "2026-12-21T15:47:55+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "macro": {
+   "orders": [
+    {
+     "action": "sell",
+     "instrument": "TIP",
+     "qty": 19.216910881575785,
+     "price": 104.075,
+     "amount_usd": 2000.0,
+     "reason": "Trim inflation exposure as oil is low and no inflation surprise",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "SHY",
+       "why_not": "near 25% limit"
+      }
+     ]
+    },
+    {
+     "action": "buy",
+     "instrument": "IEF",
+     "qty": 22.048285745783268,
+     "price": 90.71,
+     "amount_usd": 2000.0,
+     "reason": "Shift to intermediate gov bonds for modest yield with less inflation risk",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "SHY",
+       "why_not": "limit reached"
+      },
+      {
+       "instrument": "TLT",
+       "why_not": "longer duration"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Oil is trading at $81.6, well below the $85 trigger for energy rebuilding, and there is no new inflation data, so I’m trimming TIP. I’m reallocating to IEF to keep duration modest while staying in safe government bonds.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "800e169953c8",
+   "prompt_sha": "5c00e8b8732d",
+   "memory_sha": "9fb55b8dab0c",
+   "nav_before": 90529.35,
+   "decided_utc": "2026-12-21T15:48:21+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "careful": {
+   "orders": [],
+   "rejected": [],
+   "note": "With the Treasury bill sweep yielding about 4.31% annual and no clear yield advantage from the listed bonds or other assets, I keep the book fully in cash. Upcoming FOMC meetings dominate the risk landscape, so I wait for a measurable spread before taking any position.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "800e169953c8",
+   "prompt_sha": "bd8b9599dd5d",
+   "memory_sha": "1a9400fe1407",
+   "nav_before": 101163.25,
+   "decided_utc": "2026-12-21T15:49:39+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "contrarian": {
+   "orders": [
+    {
+     "action": "sell",
+     "instrument": "XAGUSD",
+     "qty": 353.2434864992895,
+     "price": 42.22,
+     "amount_usd": 14913.94,
+     "reason": "Silver has dropped 24% and appears crowded; reallocating to a less‑held duration as yields may rise",
+     "conviction": 0.65,
+     "horizon_days": 30,
+     "considered": []
+    }
+   ],
+   "rejected": [
+    {
+     "order": {
+      "action": "buy",
+      "instrument": "SHY",
+      "amount_usd": 5000
+     },
+     "why": "you already hold 12 instruments, which is the limit; sell something before buying something new"
+    }
+   ],
+   "note": "The desk is heavily weighted into equities and longer‑duration bonds after recent gains. With the Dec 8 FOMC looming, I expect yields to edge higher, making short‑duration Treasuries attractive. I’m trimming my oversized silver position and shifting to SHY to stay opposite the crowd while respecting the macro view.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "800e169953c8",
+   "prompt_sha": "cd261e89251b",
+   "memory_sha": "9bf6582238a4",
+   "nav_before": 88240.99,
+   "decided_utc": "2026-12-21T15:50:54+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "fx": {
+   "orders": [],
+   "rejected": [],
+   "note": "With no new Fed guidance and the dollar lacking a clear edge, I keep the book in cash earning the Treasury bill rate. I’ll wait for the Dec 8‑9 FOMC outcome before deploying into FX.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "800e169953c8",
+   "prompt_sha": "f0d2ceb91983",
+   "memory_sha": "6b06ac0138aa",
+   "nav_before": 101022.66,
+   "decided_utc": "2026-12-21T15:52:16+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "metals": {
+   "orders": [],
+   "rejected": [],
+   "note": "Gold has slipped 13% and silver 5% recent, pushing the combined metal price drop over 5% in the last five days. Our metal allocation is already ~13.9%, below the 15% threshold, so the trim rule is satisfied and I will stay in cash for now.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "800e169953c8",
+   "prompt_sha": "263a00ce1ccc",
+   "memory_sha": "29244fa12cc6",
+   "nav_before": 92769.9,
+   "decided_utc": "2026-12-21T15:53:42+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "index": {
+   "orders": [],
+   "rejected": [],
+   "note": "",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "unreachable",
+    "why": "AllProvidersDown: groq: HTTP 400 Bad Request {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\""
+   },
+   "snapshot_id": "800e169953c8",
+   "prompt_sha": "9068927043b5",
+   "memory_sha": "d8afb6aec678",
+   "nav_before": 97190.3,
+   "decided_utc": "2026-12-21T15:54:06+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  }
+ }
+}

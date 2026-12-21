@@ -141,3 +141,5 @@
 - [2026-12-17] Re‑evaluate after next FOMC for any bond spread > cash yield.
 
 - [2026-12-18] Re‑evaluate after the next FOMC meeting for any bond spreads over cash.
+
+- [2026-12-21] Check bond spreads after the next FOMC for any instrument offering a margin over the 4.3% cash yield.

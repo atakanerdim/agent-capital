@@ -141,3 +141,5 @@
 - [2026-12-17] Track corporate bond spread data after the next Fed minutes for further allocation decisions.
 
 - [2026-12-18] Watch WTI break $85 for possible next allocation.
+
+- [2026-12-21] Watch post‑FOMC yield moves; if 10‑bp rise, consider scaling SHY further.
