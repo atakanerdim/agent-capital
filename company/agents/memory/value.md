@@ -145,3 +145,5 @@
 - [2026-12-18] Re‑evaluate bond yields vs cash after the next FOMC meeting.
 
 - [2026-12-21] Re‑evaluate bond caps after the next FOMC meeting.
+
+- [2026-12-22] Re‑evaluate LQD and TLT yields vs 4.33% cash before the next trade.
