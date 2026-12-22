@@ -143,3 +143,5 @@
 - [2026-12-18] Watch WTI break $85 for possible next allocation.
 
 - [2026-12-21] Watch post‑FOMC yield moves; if 10‑bp rise, consider scaling SHY further.
+
+- [2026-12-22] Monitor Dec 8 Fed minutes for yield‑curve shifts; adjust duration exposure accordingly.
