@@ -147,3 +147,5 @@
 - [2026-12-21] Re‑evaluate bond caps after the next FOMC meeting.
 
 - [2026-12-22] Re‑evaluate LQD and TLT yields vs 4.33% cash before the next trade.
+
+- [2026-12-23] Re‑evaluate EMB discount after reaching cap; watch for further widening

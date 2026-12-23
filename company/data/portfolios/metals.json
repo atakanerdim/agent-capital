@@ -1,6 +1,6 @@
 {
  "advisor": "metals",
- "cash": 79914.37,
+ "cash": 79923.99,
  "positions": {
   "XAUUSD": {
    "qty": 3.40742479,
@@ -14,5 +14,5 @@
  "opened": "2026-09-09",
  "currency": "USD",
  "last_traded": "2026-12-10",
- "carried_to": "2026-12-22"
+ "carried_to": "2026-12-23"
 }

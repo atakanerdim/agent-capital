@@ -147,3 +147,5 @@
 - [2026-12-21] Monitor the 5‑day combined metal price; if it stabilises, consider adding back modest metal exposure.
 
 - [2026-12-22] Re‑check 5‑day combined gold‑silver move tomorrow.
+
+- [2026-12-23] Re‑check 5‑day combined gold‑silver price change tomorrow.

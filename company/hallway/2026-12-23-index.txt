@@ -1,0 +1,1 @@
+Grace Okonkwo: Adjusted SPY/TLT to respect 25% cap and bring TLT back within drift limits.

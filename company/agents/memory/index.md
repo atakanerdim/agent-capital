@@ -139,3 +139,5 @@
 - [2026-12-18] Monitor whether $100 nudges keep EFA/TLT within 0.5% after next valuation.
 
 - [2026-12-22] Watch cash weight next week; if it climbs above 27% execute another $100 buy into the most under‑weight core fund.
+
+- [2026-12-23] Watch cash next week; if >27% add $100 to the most under‑weight core fund.
