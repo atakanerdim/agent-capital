@@ -149,3 +149,5 @@
 - [2026-12-22] Re‑evaluate EURUSD and GBPUSD if any Fed guidance or macro surprise appears.
 
 - [2026-12-23] Re‑evaluate EURUSD and GBPUSD if Fed guidance signals USD weakness.
+
+- [2026-12-24] Re‑evaluate EURUSD and GBPUSD after Jan‑26 FOMC minutes.

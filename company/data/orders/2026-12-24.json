@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-24",
+ "advisors": {
+  "momentum": {
+   "orders": [],
+   "rejected": [],
+   "note": "Without prior price data I cannot tell which instruments are trending upward today. The cash earns 4.33% annual, so I will keep the book in cash until a clear momentum emerges.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "8f33521dd5ec",
+   "prompt_sha": "bf7d449b108b",
+   "memory_sha": "563da2c79f5b",
+   "nav_before": 101199.7,
+   "decided_utc": "2026-12-24T14:05:00+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "value": {
+   "orders": [
+    {
+     "action": "buy",
+     "instrument": "HYG",
+     "qty": 2.6246719160104988,
+     "price": 76.2,
+     "amount_usd": 200.0,
+     "reason": "still trading below cost with room under 25% cap",
+     "conviction": 0.6,
+     "horizon_days": 180,
+     "considered": [
+      {
+       "instrument": "IEF",
+       "why_not": "no clear discount relative to its own history"
+      },
+      {
+       "instrument": "LQD",
+       "why_not": "price near cost, no discount"
+      },
+      {
+       "instrument": "SHY",
+       "why_not": "short‑term yield comparable to cash"
+      },
+      {
+       "instrument": "EMB",
+       "why_not": "already near cap, only tiny addition possible"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Cash is earning 4.33% while HYG remains at a modest discount, and the 25% concentration limit still permits a small buy. I’ll keep the position modest and monitor the discount trend over the next month.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "8f33521dd5ec",
+   "prompt_sha": "e61c074f59e9",
+   "memory_sha": "e37e85a91661",
+   "nav_before": 99167.35,
+   "decided_utc": "2026-12-24T14:05:01+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "macro": {
+   "orders": [],
+   "rejected": [],
+   "note": "WTI remains rangebound at $80.56, well shy of the $85 threshold needed to justify adding further to energy exposure before year-end. Fixed-income holdings and short-duration cash earning 4.33% provide steady ballast in a quiet holiday tape. We hold current weights and await the January macro data flow.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "8f33521dd5ec",
+   "prompt_sha": "5c00e8b8732d",
+   "memory_sha": "d002a3b3908f",
+   "nav_before": 91101.84,
+   "decided_utc": "2026-12-24T14:06:20+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "careful": {
+   "orders": [],
+   "rejected": [],
+   "note": "With the Treasury sweep yielding ~4.33% annual and no bond or fund offering a clear spread over that rate, staying fully in cash remains the safest choice. Upcoming FOMC meetings may shift yields, so I will monitor for any mispricing thereafter.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "8f33521dd5ec",
+   "prompt_sha": "bd8b9599dd5d",
+   "memory_sha": "68370e722e55",
+   "nav_before": 101199.7,
+   "decided_utc": "2026-12-24T14:07:44+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "contrarian": {
+   "orders": [
+    {
+     "action": "sell",
+     "instrument": "TLT",
+     "qty": 24.536863186881963,
+     "price": 79.89,
+     "amount_usd": 1960.25,
+     "reason": "Crowded long‑duration bond; FOMC likely to raise rates",
+     "conviction": 0.7,
+     "horizon_days": 30,
+     "considered": []
+    }
+   ],
+   "rejected": [
+    {
+     "order": {
+      "action": "buy",
+      "instrument": "SHY",
+      "amount_usd": 2000
+     },
+     "why": "you already hold 12 instruments, which is the limit; sell something before buying something new"
+    }
+   ],
+   "note": "The market appears set for higher rates after the Dec 8 Fed meeting, putting pressure on long‑duration bonds like TLT. I’m shifting to short‑duration exposure while keeping a modest bond base. Cash will continue to earn the Treasury‑bill rate.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "8f33521dd5ec",
+   "prompt_sha": "cd261e89251b",
+   "memory_sha": "a3474e2ad743",
+   "nav_before": 88531.46,
+   "decided_utc": "2026-12-24T14:07:45+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "fx": {
+   "orders": [],
+   "rejected": [],
+   "note": "No clear post‑FOMC signal on USD strength; the next Fed guidance is not due until late January. I will keep the book in cash earning the 4.33% Treasury sweep.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "8f33521dd5ec",
+   "prompt_sha": "f0d2ceb91983",
+   "memory_sha": "0ac63b812b81",
+   "nav_before": 101059.08,
+   "decided_utc": "2026-12-24T14:09:40+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "metals": {
+   "orders": [
+    {
+     "action": "buy",
+     "instrument": "XAUUSD",
+     "qty": 0.2734107997265892,
+     "price": 3657.5,
+     "amount_usd": 1000.0,
+     "reason": "Gold price is down 12.7% while cash yield is modest; adding a small position brings metal exposure close to target 15%",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "SHY",
+       "why_not": "Yield similar to cash, no metal bias"
+      },
+      {
+       "instrument": "XAGUSD",
+       "why_not": "Silver already down less, prefer gold upside"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Gold has fallen sharply today, pulling the metal portion of the book to about 14% of NAV. With cash earning the Treasury rate, a modest addition to gold brings exposure near the desired ceiling without breaching the 15% limit. No 5‑day combined drop signal has appeared, so no forced trim is needed.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "8f33521dd5ec",
+   "prompt_sha": "263a00ce1ccc",
+   "memory_sha": "174c0d593842",
+   "nav_before": 92876.17,
+   "decided_utc": "2026-12-24T14:11:33+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "index": {
+   "orders": [
+    {
+     "action": "buy",
+     "instrument": "TLT",
+     "qty": 1.251721116535236,
+     "price": 79.89,
+     "amount_usd": 100.0,
+     "reason": "TLT weight drifts >0.5% under target",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "SPY",
+       "why_not": "smaller drift"
+      },
+      {
+       "instrument": "EFA",
+       "why_not": "smaller drift"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Cash sits at ~25.8% of NAV, slightly above the ideal 25% but below the 27% trigger. TLT has slipped just beyond the 0.5% drift tolerance, so a modest $100 buy brings it back toward target without breaching the 25% cap. No other market signals force action today.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "8f33521dd5ec",
+   "prompt_sha": "9068927043b5",
+   "memory_sha": "624d7dda3102",
+   "nav_before": 97633.07,
+   "decided_utc": "2026-12-24T14:13:27+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  }
+ }
+}
