@@ -1,6 +1,6 @@
 {
  "advisor": "index",
- "cash": 25196.11,
+ "cash": 25099.14,
  "positions": {
   "SPY": {
    "qty": 33.25764544,
@@ -11,12 +11,12 @@
    "cost": 25678.74
   },
   "TLT": {
-   "qty": 298.84871828,
-   "cost": 24353.3
+   "qty": 300.1004394,
+   "cost": 24453.3
   }
  },
  "opened": "2026-09-09",
  "currency": "USD",
- "last_traded": "2026-12-23",
- "carried_to": "2026-12-23"
+ "last_traded": "2026-12-24",
+ "carried_to": "2026-12-24"
 }

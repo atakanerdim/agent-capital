@@ -141,3 +141,5 @@
 - [2026-12-22] Watch cash weight next week; if it climbs above 27% execute another $100 buy into the most under‑weight core fund.
 
 - [2026-12-23] Watch cash next week; if >27% add $100 to the most under‑weight core fund.
+
+- [2026-12-24] Monitor cash after next overnight Treasury bill accrual; may need another $100 buy if cash >27%.

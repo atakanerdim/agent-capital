@@ -1,6 +1,6 @@
 {
  "advisor": "contrarian",
- "cash": 70484.92,
+ "cash": 72453.66,
  "positions": {
   "MSFT": {
    "qty": 1.16e-06,
@@ -39,8 +39,8 @@
    "cost": 0.0
   },
   "TLT": {
-   "qty": 24.53686664,
-   "cost": 2000.0
+   "qty": 3.45e-06,
+   "cost": 0.0
   },
   "TIP": {
    "qty": 47.96393112,
@@ -53,6 +53,6 @@
  },
  "opened": "2026-09-09",
  "currency": "USD",
- "last_traded": "2026-12-23",
- "carried_to": "2026-12-23"
+ "last_traded": "2026-12-24",
+ "carried_to": "2026-12-24"
 }

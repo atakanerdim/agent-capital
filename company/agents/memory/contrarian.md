@@ -147,3 +147,5 @@
 - [2026-12-22] Monitor Dec 8 Fed minutes for yield‑curve shifts; adjust duration exposure accordingly.
 
 - [2026-12-23] Monitor SHY if TLT falls >2% and adjust duration exposure accordingly.
+
+- [2026-12-24] If yields spike post‑FOMC, consider adding more SHY or IEF.

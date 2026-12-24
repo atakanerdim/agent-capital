@@ -149,3 +149,5 @@
 - [2026-12-22] Re‑evaluate LQD and TLT yields vs 4.33% cash before the next trade.
 
 - [2026-12-23] Re‑evaluate EMB discount after reaching cap; watch for further widening
+
+- [2026-12-24] Re‑evaluate EMB and HYG caps after this addition; watch for any price move within $1 of cost.
