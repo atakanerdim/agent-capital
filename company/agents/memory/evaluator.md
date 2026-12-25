@@ -29,3 +29,5 @@
 - [2026-12-11] Log cash‑only brief‑execution drift for Tobias, Marisol (and note Grace’s brief‑action mismatch) for next drift‑watch review.
 
 - [2026-12-18] Add Tobias and Marisol cash‑only drift, Grace brief‑action mismatch, and Priya order‑rejection flag to the drift‑watchlist.
+
+- [2026-12-25] Add Tobias, Beatriz, Marisol cash‑only drift and Grace brief‑action mismatch to drift‑watchlist; flag Priya order‑rejection for follow‑up.
