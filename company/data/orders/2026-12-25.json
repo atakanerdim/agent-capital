@@ -1,0 +1,241 @@
+{
+ "date": "2026-12-25",
+ "advisors": {
+  "momentum": {
+   "orders": [],
+   "rejected": [],
+   "note": "With no clear price direction on any instrument today, there is no obvious momentum to capture. I will keep the book in cash to earn the overnight Treasury bill rate while waiting for a clearer signal.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "63f300100c9e",
+   "prompt_sha": "bf7d449b108b",
+   "memory_sha": "52b849b7f057",
+   "nav_before": 101211.87,
+   "decided_utc": "2026-12-25T14:01:29+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "value": {
+   "orders": [],
+   "rejected": [],
+   "note": "Cash earning 4.33% still outperforms the modest discounts in EMB and HYG, both of which are at the 25% position cap. No obvious cheap dislocation is visible among the tradable instruments today, so I keep the cash idle.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "63f300100c9e",
+   "prompt_sha": "e61c074f59e9",
+   "memory_sha": "63888224c6be",
+   "nav_before": 99236.84,
+   "decided_utc": "2026-12-25T14:01:30+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "macro": {
+   "orders": [],
+   "rejected": [],
+   "note": "Oil is trading below the $85 trigger, so there is no impetus to rebuild XOM exposure. Bond prices are near par and TIP is modestly above 100, indicating no clear signal to tilt duration. I will keep the current allocation and let the next macro move guide action.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "63f300100c9e",
+   "prompt_sha": "5c00e8b8732d",
+   "memory_sha": "755460be62e2",
+   "nav_before": 91291.41,
+   "decided_utc": "2026-12-25T14:01:55+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "careful": {
+   "orders": [],
+   "rejected": [],
+   "note": "With the Treasury‑bill sweep yielding ~4.33% annual and no bond or other instrument showing a clear spread above that, I keep the book fully in cash. Upcoming FOMC meetings may shift rates, so I’ll watch for mispriced fixed‑income opportunities.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "63f300100c9e",
+   "prompt_sha": "bd8b9599dd5d",
+   "memory_sha": "c9dee8245d86",
+   "nav_before": 101211.87,
+   "decided_utc": "2026-12-25T14:03:14+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "contrarian": {
+   "orders": [],
+   "rejected": [
+    {
+     "order": {
+      "action": "buy",
+      "instrument": "SHY",
+      "amount_usd": 10000
+     },
+     "why": "you already hold 12 instruments, which is the limit; sell something before buying something new"
+    }
+   ],
+   "note": "The market is poised for a possible rate hike after the upcoming Fed minutes, which should push short‑term yields higher. Most peers remain heavy on equities and long bonds, so short‑duration Treasuries are a contrarian tilt.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "all_rejected",
+    "why": "1 order(s) asked for, none reached the book"
+   },
+   "snapshot_id": "63f300100c9e",
+   "prompt_sha": "cd261e89251b",
+   "memory_sha": "fe992fb3e85d",
+   "nav_before": 88506.11,
+   "decided_utc": "2026-12-25T14:05:07+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "fx": {
+   "orders": [],
+   "rejected": [],
+   "note": "I remain fully in cash as the Dec‑8‑9 FOMC minutes have not indicated a clear USD direction. With no fresh macro signal, any FX position would need to beat the 4.33% Treasury sweep. I will watch the Jan‑26 FOMC release for a trigger.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "63f300100c9e",
+   "prompt_sha": "f0d2ceb91983",
+   "memory_sha": "c29f53c92126",
+   "nav_before": 101071.24,
+   "decided_utc": "2026-12-25T14:05:31+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "metals": {
+   "orders": [
+    {
+     "action": "sell",
+     "instrument": "XAUUSD",
+     "qty": 2.550250911783256,
+     "price": 3646.7,
+     "amount_usd": 9300.0,
+     "reason": "Comply with 5% 5‑day drop rule by reducing metal exposure",
+     "conviction": 0.8,
+     "horizon_days": 5,
+     "considered": [
+      {
+       "instrument": "XAGUSD",
+       "why_not": "value too small to meet required reduction"
+      },
+      {
+       "instrument": "SHY",
+       "why_not": "bond exposure not needed for rule compliance"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Gold has fallen 12% and silver 4% today, pushing the combined 5‑day price drop above the 5% threshold, so the rule forces a reduction. I moved $9.3k from gold into cash to bring metal allocation well below 15%.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "63f300100c9e",
+   "prompt_sha": "263a00ce1ccc",
+   "memory_sha": "0a0897631e5f",
+   "nav_before": 92844.6,
+   "decided_utc": "2026-12-25T14:06:51+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "index": {
+   "orders": [
+    {
+     "action": "buy",
+     "instrument": "TLT",
+     "qty": 1.2551776076314798,
+     "price": 79.67,
+     "amount_usd": 100.0,
+     "reason": "TLT has drifted 0.60% below its 25% target allocation, triggering a mandatory minimum rebalance.",
+     "conviction": 0.8,
+     "horizon_days": 30,
+     "considered": []
+    }
+   ],
+   "rejected": [],
+   "note": "Markets are quiet on the holiday schedule, but mechanical discipline does not take days off. TLT has drifted to 24.40% of NAV, crossing our 0.5% drift threshold against its 25% target. We execute the required $100 rebalancing purchase while leaving the rest of the book untouched.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "63f300100c9e",
+   "prompt_sha": "9068927043b5",
+   "memory_sha": "8fb370b66cb4",
+   "nav_before": 97973.11,
+   "decided_utc": "2026-12-25T14:08:45+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  }
+ }
+}

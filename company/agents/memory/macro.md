@@ -149,3 +149,5 @@
 - [2026-12-23] Revisit XOM if WTI breaches $85.
 
 - [2026-12-24] Maintain discipline on WTI $85 trigger for XOM before adjusting energy weight.
+
+- [2026-12-25] Revisit XOM if WTI breaches $85.
