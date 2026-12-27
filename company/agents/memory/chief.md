@@ -27,3 +27,5 @@
 - [2026-12-13] Add concise cash‑deployment trigger to each brief to improve conversion.
 
 - [2026-12-20] Track lag between cash‑deployment trigger wording and execution for each strategy.
+
+- [2026-12-27] Add average cash‑deployment trigger‑to‑execution lag metric to the monthly performance summary.
