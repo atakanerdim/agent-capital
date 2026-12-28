@@ -153,3 +153,5 @@
 - [2026-12-24] Re‑evaluate EURUSD and GBPUSD after Jan‑26 FOMC minutes.
 
 - [2026-12-25] Re‑evaluate EURUSD and GBPUSD after Jan‑26 FOMC minutes.
+
+- [2026-12-28] Re‑evaluate EURUSD and GBPUSD after the Jan‑26 FOMC minutes.

@@ -145,3 +145,5 @@
 - [2026-12-24] Load prior price series before next momentum scan.
 
 - [2026-12-25] Load prior price series before next scan.
+
+- [2026-12-28] Load prior price series before next momentum scan.

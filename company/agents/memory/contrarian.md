@@ -151,3 +151,5 @@
 - [2026-12-24] If yields spike post‑FOMC, consider adding more SHY or IEF.
 
 - [2026-12-25] Re‑evaluate SHY after the next FOMC meeting.
+
+- [2026-12-28] If TLT price falls >2% after the next Fed minutes, consider adding SHY as a short‑duration hedge.
