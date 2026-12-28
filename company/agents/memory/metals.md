@@ -153,3 +153,5 @@
 - [2026-12-24] Watch 5‑day combined gold‑silver price; trim if >5% drop.
 
 - [2026-12-25] Watch for a stable gold price; consider rebuilding if no further decline over two weeks.
+
+- [2026-12-28] If gold and silver stabilize over the next week, consider a modest rebuild of metal exposure.

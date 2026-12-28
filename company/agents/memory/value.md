@@ -153,3 +153,5 @@
 - [2026-12-24] Re‑evaluate EMB and HYG caps after this addition; watch for any price move within $1 of cost.
 
 - [2026-12-25] Re‑evaluate bond discounts after the next FOMC meeting for potential entry.
+
+- [2026-12-28] Monitor EMB discount and cap; consider further add if still below cost after next 30‑day trend

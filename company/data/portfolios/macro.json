@@ -1,14 +1,10 @@
 {
  "advisor": "macro",
- "cash": 4898.93,
+ "cash": 6575.61,
  "positions": {
   "XOM": {
    "qty": 124.5695911,
    "cost": 20482.26
-  },
-  "CAT": {
-   "qty": 2.85629986,
-   "cost": 2318.5
   },
   "XAUUSD": {
    "qty": 0.00019114,
@@ -41,6 +37,6 @@
  },
  "opened": "2026-09-09",
  "currency": "USD",
- "last_traded": "2026-12-21",
- "carried_to": "2026-12-25"
+ "last_traded": "2026-12-28",
+ "carried_to": "2026-12-28"
 }

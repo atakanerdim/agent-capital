@@ -1,6 +1,6 @@
 {
  "advisor": "index",
- "cash": 25002.16,
+ "cash": 25011.18,
  "positions": {
   "SPY": {
    "qty": 33.25764544,
@@ -18,5 +18,5 @@
  "opened": "2026-09-09",
  "currency": "USD",
  "last_traded": "2026-12-25",
- "carried_to": "2026-12-25"
+ "carried_to": "2026-12-28"
 }

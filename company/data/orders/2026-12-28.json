@@ -1,0 +1,241 @@
+{
+ "date": "2026-12-28",
+ "advisors": {
+  "momentum": {
+   "orders": [],
+   "rejected": [],
+   "note": "All holdings are cash and there is no prior price series to identify any upward moves. Without a clear momentum signal I prefer to keep the cash earning the Treasury bill rate today. I will load prior price data for the next scan.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "9bc58987680a",
+   "prompt_sha": "bf7d449b108b",
+   "memory_sha": "7890ce339aae",
+   "nav_before": 101248.39,
+   "decided_utc": "2026-12-28T16:57:34+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "value": {
+   "orders": [
+    {
+     "action": "buy",
+     "instrument": "EMB",
+     "qty": 1.1122851899226962,
+     "price": 89.905,
+     "amount_usd": 100.0,
+     "reason": "Add to EMB while still under 25% cap as its ~4% discount persists",
+     "conviction": 0.6,
+     "horizon_days": 180,
+     "considered": [
+      {
+       "instrument": "HYG",
+       "why_not": "at cap and smaller discount"
+      },
+      {
+       "instrument": "IEF",
+       "why_not": "no discount evidence"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "EMB remains below cost with a roughly 4% discount and still has room under the 25% position limit. Cash earns 4.33% risk‑free, but EMB’s yield advantage justifies a modest addition.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "9bc58987680a",
+   "prompt_sha": "e61c074f59e9",
+   "memory_sha": "8293d30282c9",
+   "nav_before": 99221.85,
+   "decided_utc": "2026-12-28T16:57:35+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "macro": {
+   "orders": [
+    {
+     "action": "sell",
+     "instrument": "CAT",
+     "qty": 2.85629986,
+     "price": 586.39,
+     "amount_usd": 1674.91,
+     "reason": "WTI below $85 keeps cyclicals weak, trimming CAT reduces exposure",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "XOM",
+       "why_not": "energy exposure still needed"
+      },
+      {
+       "instrument": "LQD",
+       "why_not": "credit risk unchanged"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Oil price is modest at $79.65, keeping cyclical demand low while the dollar remains strong against major currencies. I am staying defensive with cash and short‑term bonds and trimming CAT exposure.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "9bc58987680a",
+   "prompt_sha": "5c00e8b8732d",
+   "memory_sha": "7c9f13b9d2df",
+   "nav_before": 91343.8,
+   "decided_utc": "2026-12-28T16:58:02+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "careful": {
+   "orders": [],
+   "rejected": [],
+   "note": "Cash continues to earn the 4.33% Treasury sweep, and no listed instrument shows a clear spread over that risk‑free rate. With the upcoming FOMC meetings and no obvious downside‑protected opportunities, I am staying fully in cash today.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "9bc58987680a",
+   "prompt_sha": "bd8b9599dd5d",
+   "memory_sha": "d09830b0b9a6",
+   "nav_before": 101248.39,
+   "decided_utc": "2026-12-28T16:59:55+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "contrarian": {
+   "orders": [],
+   "rejected": [],
+   "note": "The desk's top performers are likely riding equity rallies, while I remain under‑exposed to stocks and hold a modest bond and metal base. With yields still volatile and cash earning 4.33% risk‑free, I am waiting for a clearer divergence before adding new positions.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "9bc58987680a",
+   "prompt_sha": "cd261e89251b",
+   "memory_sha": "e50fd34bfffe",
+   "nav_before": 88370.37,
+   "decided_utc": "2026-12-28T17:00:23+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "fx": {
+   "orders": [],
+   "rejected": [],
+   "note": "The Dec 8‑9 FOMC left policy direction unclear and the FX landscape shows no strong USD‑relative signal. Cash earns 4.33% annual and is the safest holding while we await fresh data. I will stay in cash for now.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "9bc58987680a",
+   "prompt_sha": "f0d2ceb91983",
+   "memory_sha": "f30312883243",
+   "nav_before": 101107.71,
+   "decided_utc": "2026-12-28T17:01:12+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "metals": {
+   "orders": [],
+   "rejected": [],
+   "note": "Metals are sharply down but only represent ~5% of the book, well below the 15% cap. No 5‑day combined price drop signal is evident, and cash is earning a solid 4.33% Treasury rate, so I stay patient.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "9bc58987680a",
+   "prompt_sha": "263a00ce1ccc",
+   "memory_sha": "b112fb348441",
+   "nav_before": 92816.47,
+   "decided_utc": "2026-12-28T17:02:33+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "index": {
+   "orders": [],
+   "rejected": [],
+   "note": "Cash sits at ~25.6% of NAV, comfortably below the 30% trigger and core fund weights are within the 0.5% drift tolerance of the ~25% target each. With no significant weight drift or cash excess, the portfolio stays put today.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "9bc58987680a",
+   "prompt_sha": "9068927043b5",
+   "memory_sha": "bac0dd115ed8",
+   "nav_before": 97729.07,
+   "decided_utc": "2026-12-28T17:03:01+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  }
+ }
+}
