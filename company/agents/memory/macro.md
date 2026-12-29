@@ -153,3 +153,5 @@
 - [2026-12-25] Revisit XOM if WTI breaches $85.
 
 - [2026-12-28] If WTI crosses $85, revisit XOM and consider adding energy
+
+- [2026-12-29] If WTI crosses $85, consider rebuilding XOM

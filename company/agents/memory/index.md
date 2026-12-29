@@ -147,3 +147,5 @@
 - [2026-12-25] TLT rebalanced by $100; continue monitoring SPY and TLT weight drift into year-end.
 
 - [2026-12-28] Watch cash after next overnight Treasury bill accrual for potential $100 buy if it climbs above 27%.
+
+- [2026-12-29] Watch cash after next T‑bill accrual; if >27% add $100 to the most under‑weight core fund.
