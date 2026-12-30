@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-30",
+ "advisors": {
+  "momentum": {
+   "orders": [],
+   "rejected": [],
+   "note": "No clear upward momentum can be identified without prior price data, so I keep cash earning the Treasury rate. I’ll revisit when I have a price series to compare.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "33fb78b6e04d",
+   "prompt_sha": "bf7d449b108b",
+   "memory_sha": "526eb6aea392",
+   "nav_before": 101272.77,
+   "decided_utc": "2026-12-30T14:31:22+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "value": {
+   "orders": [],
+   "rejected": [],
+   "note": "Cash remains idle earning 4.32% after the recent FOMC meeting. EMB and HYG are still near their caps and only modestly discounted; no new clear cheap dislocation appears today.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "33fb78b6e04d",
+   "prompt_sha": "e61c074f59e9",
+   "memory_sha": "1d8f87b800ec",
+   "nav_before": 99116.96,
+   "decided_utc": "2026-12-30T14:31:23+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "macro": {
+   "orders": [],
+   "rejected": [],
+   "note": "WTI is at $77, below the $85 trigger for rebuilding XOM, and bond prices are modestly down, hinting at a possible rise in rates. With cash scarce and the portfolio already balanced across duration and sector, I keep the current holdings unchanged.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "33fb78b6e04d",
+   "prompt_sha": "5c00e8b8732d",
+   "memory_sha": "46d2a218aac5",
+   "nav_before": 91411.19,
+   "decided_utc": "2026-12-30T14:33:16+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "careful": {
+   "orders": [],
+   "rejected": [],
+   "note": "All quoted instruments lack a clear spread over the 4.32% annual cash rate, and with the next FOMC meeting approaching there is no evident upside. I will remain fully in cash to preserve capital.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "33fb78b6e04d",
+   "prompt_sha": "bd8b9599dd5d",
+   "memory_sha": "ad0233c8c543",
+   "nav_before": 101272.77,
+   "decided_utc": "2026-12-30T14:33:44+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "contrarian": {
+   "orders": [],
+   "rejected": [
+    {
+     "order": {
+      "action": "sell",
+      "instrument": "EMB",
+      "amount_usd": 62.47
+     },
+     "why": "an order of $62.47 is below the $100 minimum — too small to be a position, only a fee"
+    },
+    {
+     "order": {
+      "action": "buy",
+      "instrument": "SHY",
+      "amount_usd": 5000
+     },
+     "why": "you already hold 12 instruments, which is the limit; sell something before buying something new"
+    }
+   ],
+   "note": "Crowd continues to pile into equities and longer‑duration bonds; with yields expected to edge higher after the upcoming Fed meeting, I’m trimming EM exposure and adding short‑duration SHY as a defensive hedge.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "all_rejected",
+    "why": "2 order(s) asked for, none reached the book"
+   },
+   "snapshot_id": "33fb78b6e04d",
+   "prompt_sha": "cd261e89251b",
+   "memory_sha": "3ca6ce2599ba",
+   "nav_before": 88262.94,
+   "decided_utc": "2026-12-30T14:34:58+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "fx": {
+   "orders": [],
+   "rejected": [],
+   "note": "The Dec 8‑9 FOMC minutes left the dollar without a decisive bias, and no macro surprise has emerged. With cash earning the 4.32% T‑bill rate, I stay parked awaiting clearer USD strength or weakness.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "33fb78b6e04d",
+   "prompt_sha": "f0d2ceb91983",
+   "memory_sha": "7d57d5d14850",
+   "nav_before": 101132.06,
+   "decided_utc": "2026-12-30T14:36:04+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "metals": {
+   "orders": [],
+   "rejected": [],
+   "note": "Gold and silver are both down about 7% since purchase, but the 5‑day combined price drop rule has not been triggered, so the portfolio remains comfortably below the 15% metal ceiling. With cash earning the Treasury rate and no clear sign of a price floor, I’ll stay patient and keep the current allocation unchanged today.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "33fb78b6e04d",
+   "prompt_sha": "263a00ce1ccc",
+   "memory_sha": "04a075616dc3",
+   "nav_before": 92741.29,
+   "decided_utc": "2026-12-30T14:38:48+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "index": {
+   "orders": [],
+   "rejected": [],
+   "note": "Cash sits at 25.6% of NAV, comfortably below the 27% ceiling. Core holdings are within the 0.5% drift band (SPY 25.1%, EFA 24.8%, TLT 24.5%), so no rebalancing is required today. With no new price‑driven opportunities and no cash excess, I stay idle.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "33fb78b6e04d",
+   "prompt_sha": "9068927043b5",
+   "memory_sha": "ce0f32a3062f",
+   "nav_before": 97577.21,
+   "decided_utc": "2026-12-30T14:41:42+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  }
+ }
+}

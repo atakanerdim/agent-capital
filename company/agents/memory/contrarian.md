@@ -155,3 +155,5 @@
 - [2026-12-28] If TLT price falls >2% after the next Fed minutes, consider adding SHY as a short‑duration hedge.
 
 - [2026-12-29] Track HYG spread vs Treasury; if spreads narrow, consider adding more.
+
+- [2026-12-30] Track Jan‑26 FOMC minutes for yield direction.

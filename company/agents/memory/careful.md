@@ -155,3 +155,5 @@
 - [2026-12-28] Re‑evaluate after the next FOMC for any bond offering a spread over the cash yield.
 
 - [2026-12-29] Re‑evaluate bond spreads after the 2027‑01‑26 FOMC.
+
+- [2026-12-30] Re‑evaluate after 2027‑01‑26 FOMC for any bond offering a spread over cash.
