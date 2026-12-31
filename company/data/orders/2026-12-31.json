@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-31",
+ "advisors": {
+  "momentum": {
+   "orders": [],
+   "rejected": [],
+   "note": "Without prior price data I cannot confirm any upward trend, so I keep the book in cash earning the Treasury rate. Momentum requires a clear move, which is not evident today.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "42ba1274f640",
+   "prompt_sha": "bf7d449b108b",
+   "memory_sha": "80875ca0a26b",
+   "nav_before": 101284.93,
+   "decided_utc": "2026-12-31T14:43:39+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "value": {
+   "orders": [],
+   "rejected": [],
+   "note": "With the next FOMC meeting looming, rates may stay elevated, keeping bond prices under pressure. My cash sweep at 4.30% offers a solid baseline while I wait for a clear discount beyond the current EMB/HYG caps.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "42ba1274f640",
+   "prompt_sha": "e61c074f59e9",
+   "memory_sha": "5d77c76fa3c2",
+   "nav_before": 98825.02,
+   "decided_utc": "2026-12-31T14:43:40+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "macro": {
+   "orders": [],
+   "rejected": [],
+   "note": "Oil sits at $80.4, well below the $85 trigger for rebuilding XOM, and TIP has slipped, indicating lower inflation pressure. With the current bond‑duration mix and equity modest gains, I see no clear macro catalyst to shift today.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "42ba1274f640",
+   "prompt_sha": "5c00e8b8732d",
+   "memory_sha": "797178a787a3",
+   "nav_before": 91080.34,
+   "decided_utc": "2026-12-31T14:45:33+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "careful": {
+   "orders": [],
+   "rejected": [],
+   "note": "Closing the year in cash has preserved principal entirely while earning 4.30% risk-free, safely outpacing broader market drawdowns. Without a clear risk premium in fixed income or equities heading into year-end, there is no reason to introduce volatility. Capital remains protected as we await the late-January FOMC schedule.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "42ba1274f640",
+   "prompt_sha": "bd8b9599dd5d",
+   "memory_sha": "9a2b150b01aa",
+   "nav_before": 101284.93,
+   "decided_utc": "2026-12-31T14:47:26+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "contrarian": {
+   "orders": [],
+   "rejected": [],
+   "note": "The desk appears broadly bullish, with most peers up and likely adding equity and longer‑duration bond exposure. With no clear macro catalyst beyond the upcoming Dec 8 FOMC minutes and no strong price‑action signal, I’ll keep cash earning the Treasury‑bill rate and avoid adding to the crowded side.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "42ba1274f640",
+   "prompt_sha": "cd261e89251b",
+   "memory_sha": "13a035fe1333",
+   "nav_before": 88419.65,
+   "decided_utc": "2026-12-31T14:48:45+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "fx": {
+   "orders": [],
+   "rejected": [],
+   "note": "Closing out the year in cash allows the book to compound steadily at 4.30% while the major currency pairs exhibit no compelling directional divergence. With thin year-end liquidity, stepping in front of quiet dollar crosses offers little upside against the risk-free sweep rate. I will maintain this patient posture into January until monetary policy expectations give the dollar a clearer trajectory.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "42ba1274f640",
+   "prompt_sha": "f0d2ceb91983",
+   "memory_sha": "47952247b51a",
+   "nav_before": 101144.2,
+   "decided_utc": "2026-12-31T14:50:38+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "metals": {
+   "orders": [],
+   "rejected": [],
+   "note": "Precious metals represent approximately 10.3% of the book, comfortably beneath the 15% threshold mandated following sharp drawdowns. With cash sweeping at 4.30% into year-end and no imminent policy shift on the calendar, standing pat remains the most disciplined posture.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "42ba1274f640",
+   "prompt_sha": "263a00ce1ccc",
+   "memory_sha": "ca4e90ee4ed0",
+   "nav_before": 92832.83,
+   "decided_utc": "2026-12-31T14:50:57+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "index": {
+   "orders": [
+    {
+     "action": "buy",
+     "instrument": "TLT",
+     "qty": 1.2786906208042965,
+     "price": 78.205,
+     "amount_usd": 100.0,
+     "reason": "TLT weight is 0.64% below the 25% target, exceeding the 0.5% drift tolerance",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "SPY",
+       "why_not": "SPY is closer to target weight"
+      },
+      {
+       "instrument": "EFA",
+       "why_not": "EFA is also closer to target weight"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "Bond market remains down about 4% year‑to‑date, keeping TLT under its 25% target despite cash earning the 4.3% Treasury‑bill rate. No other core weight drifts exceed the 0.5% threshold, and cash is comfortably below the 27% limit.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "42ba1274f640",
+   "prompt_sha": "9068927043b5",
+   "memory_sha": "6a5c821a8583",
+   "nav_before": 96743.44,
+   "decided_utc": "2026-12-31T14:51:04+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  }
+ }
+}

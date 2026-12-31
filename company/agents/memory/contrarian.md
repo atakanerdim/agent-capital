@@ -157,3 +157,5 @@
 - [2026-12-29] Track HYG spread vs Treasury; if spreads narrow, consider adding more.
 
 - [2026-12-30] Track Jan‑26 FOMC minutes for yield direction.
+
+- [2026-12-31] Watch Dec 8 FOMC minutes for any shift in yield curve expectations before re‑entering bonds.
