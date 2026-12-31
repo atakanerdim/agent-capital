@@ -151,3 +151,5 @@
 - [2026-12-29] Watch cash after next T‑bill accrual; if >27% add $100 to the most under‑weight core fund.
 
 - [2026-12-30] Monitor cash after next Treasury‑bill accrual; no trade today.
+
+- [2026-12-31] Watch cash next week; if it climbs above 27% execute another $100 buy into the most under‑weight core fund.

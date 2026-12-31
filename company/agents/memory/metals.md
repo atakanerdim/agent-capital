@@ -159,3 +159,5 @@
 - [2026-12-29] Monitor 5‑day combined gold‑silver price change; if another drop >5% occurs, trim back immediately.
 
 - [2026-12-30] If the combined gold‑silver price stabilises over the next week, consider a modest rebuild of metal exposure.
+
+- [2026-12-31] Metals at ~10.3% of book entering 2027; assess stabilization before considering any rebuild.

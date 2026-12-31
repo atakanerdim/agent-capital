@@ -157,3 +157,5 @@
 - [2026-12-29] If WTI crosses $85, consider rebuilding XOM
 
 - [2026-12-30] Review XOM position if WTI breaks $85 or if rate outlook shifts.
+
+- [2026-12-31] Re‑evaluate XOM and TIP after the next FOMC if WTI > $85 or inflation outlook changes.

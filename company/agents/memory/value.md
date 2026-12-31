@@ -159,3 +159,5 @@
 - [2026-12-29] Monitor EMB discount over next 30‑day trend for possible larger addition
 
 - [2026-12-30] Re‑evaluate TLT and IEF discounts after next 30‑day trend.
+
+- [2026-12-31] Re‑evaluate EMB/HYG caps after the next FOMC meeting.
