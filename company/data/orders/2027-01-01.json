@@ -1,0 +1,249 @@
+{
+ "date": "2027-01-01",
+ "advisors": {
+  "momentum": {
+   "orders": [],
+   "rejected": [],
+   "note": "No clear momentum signals without prior price data; I will keep cash earning the Treasury rate today. Once I have the prior series I can spot upward moves.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "912227006238",
+   "prompt_sha": "bf7d449b108b",
+   "memory_sha": "e5c178410c8a",
+   "nav_before": 101297.02,
+   "decided_utc": "2027-01-01T15:09:02+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "value": {
+   "orders": [],
+   "rejected": [],
+   "note": "Bond discounts remain near our caps and there is no clear cheap signal from other assets. With cash earning 4.31% and upcoming FOMC meetings, I’ll keep the cash position and monitor for any widening discounts after the meetings.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "912227006238",
+   "prompt_sha": "e61c074f59e9",
+   "memory_sha": "68f1734c4283",
+   "nav_before": 98653.04,
+   "decided_utc": "2027-01-01T15:09:03+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "macro": {
+   "orders": [],
+   "rejected": [],
+   "note": "Oil sits at $80.6, below the $85 trigger for expanding energy exposure, and the Fed meeting later this month leaves the rate outlook unchanged. With a large short‑bond position and modest cash, I see no clear macro catalyst to adjust holdings today.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "912227006238",
+   "prompt_sha": "5c00e8b8732d",
+   "memory_sha": "c1da4147869b",
+   "nav_before": 91090.68,
+   "decided_utc": "2027-01-01T15:10:56+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "careful": {
+   "orders": [],
+   "rejected": [],
+   "note": "I see no clear spread over the 4.31% cash sweep rate among the listed instruments, so I stay fully in cash. With the upcoming 2027‑01‑26 FOMC, I will watch bond yields for any mispricing.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "912227006238",
+   "prompt_sha": "bd8b9599dd5d",
+   "memory_sha": "b67a27ddd12e",
+   "nav_before": 101297.02,
+   "decided_utc": "2027-01-01T15:12:49+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "contrarian": {
+   "orders": [],
+   "rejected": [],
+   "note": "The desk is broadly in profit, suggesting a bullish tilt, but without any concrete macro trigger (e.g., rate cut or inflation surprise) I see no clear contrarian edge today. I will keep the current modest bond and metal exposure and let cash earn the Treasury bill rate while I watch the upcoming Jan 26 FOMC for a decisive signal.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "912227006238",
+   "prompt_sha": "cd261e89251b",
+   "memory_sha": "a06721deee9a",
+   "nav_before": 88373.75,
+   "decided_utc": "2027-01-01T15:14:41+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "fx": {
+   "orders": [
+    {
+     "action": "buy",
+     "instrument": "EURUSD",
+     "qty": 9447.304353412319,
+     "price": 1.058503,
+     "amount_usd": 10000.0,
+     "reason": "Expect USD weakness versus euro ahead of upcoming Fed guidance",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "GBPUSD",
+       "why_not": "lower upside potential"
+      },
+      {
+       "instrument": "XAUUSD",
+       "why_not": "gold is less direct FX exposure"
+      },
+      {
+       "instrument": "CHFUSD",
+       "why_not": "Swiss franc may appreciate less"
+      },
+      {
+       "instrument": "AUDUSD",
+       "why_not": "weaker correlation with USD moves"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "The dollar has been flat after the Dec‑8 FOMC and market signals point to possible easing, which could weaken USD against major peers. I am allocating a modest long EUR position to capture that potential move while keeping most of the book in cash for flexibility.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "912227006238",
+   "prompt_sha": "f0d2ceb91983",
+   "memory_sha": "5f3a2a85b368",
+   "nav_before": 101156.28,
+   "decided_utc": "2027-01-01T15:16:13+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "metals": {
+   "orders": [],
+   "rejected": [],
+   "note": "Gold is down 6.5% and silver 4.8% from recent cost, leaving metal exposure at about 10% of the book. No 5‑day combined price drop >5% is evident, and with the Treasury sweep yielding 4.31% until the Jan 26 FOMC, cash remains attractive. I will hold the current metal positions and let cash earn the rate while monitoring the upcoming Fed decision.",
+   "schema_gaps": 0,
+   "held": {
+    "kind": "chose_to_hold",
+    "why": "the advisor sent no orders"
+   },
+   "snapshot_id": "912227006238",
+   "prompt_sha": "263a00ce1ccc",
+   "memory_sha": "8bb98481077d",
+   "nav_before": 92853.08,
+   "decided_utc": "2027-01-01T15:17:46+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  },
+  "index": {
+   "orders": [
+    {
+     "action": "buy",
+     "instrument": "TLT",
+     "qty": 1.2855122766422418,
+     "price": 77.79,
+     "amount_usd": 100.0,
+     "reason": "TLT weight drifted >0.5% under target",
+     "conviction": 0.6,
+     "horizon_days": 30,
+     "considered": [
+      {
+       "instrument": "SPY",
+       "why_not": "weight within 0.5% of target"
+      },
+      {
+       "instrument": "EFA",
+       "why_not": "weight within 0.5% of target"
+      }
+     ]
+    }
+   ],
+   "rejected": [],
+   "note": "TLT is slightly underweight relative to the 25% target, while SPY and EFA are on‑track. Cash sits just above 25% but well below the 30% trigger. No broader market signals compel further action today.",
+   "schema_gaps": 0,
+   "held": null,
+   "snapshot_id": "912227006238",
+   "prompt_sha": "9068927043b5",
+   "memory_sha": "a8141af63f77",
+   "nav_before": 96497.5,
+   "decided_utc": "2027-01-01T15:18:45+00:00",
+   "news_shown": [
+    "fomc:2027-12-07",
+    "fomc:2027-10-26",
+    "fomc:2027-09-14",
+    "fomc:2027-07-27",
+    "fomc:2027-06-08",
+    "fomc:2027-04-27",
+    "fomc:2027-03-16",
+    "fomc:2027-01-26"
+   ]
+  }
+ }
+}

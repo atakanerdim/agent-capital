@@ -161,3 +161,5 @@
 - [2026-12-30] If the combined gold‑silver price stabilises over the next week, consider a modest rebuild of metal exposure.
 
 - [2026-12-31] Metals at ~10.3% of book entering 2027; assess stabilization before considering any rebuild.
+
+- [2027-01-01] Check metal allocation post‑FOMC; consider modest buy if price stabilises.

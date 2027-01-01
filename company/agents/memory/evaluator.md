@@ -31,3 +31,5 @@
 - [2026-12-18] Add Tobias and Marisol cash‑only drift, Grace brief‑action mismatch, and Priya order‑rejection flag to the drift‑watchlist.
 
 - [2026-12-25] Add Tobias, Beatriz, Marisol cash‑only drift and Grace brief‑action mismatch to drift‑watchlist; flag Priya order‑rejection for follow‑up.
+
+- [2027-01-01] Watch Tobias for momentum brief abandonment; monitor Grace's recurring $100 rebalance habit against low-turnover mandate.

@@ -161,3 +161,5 @@
 - [2026-12-30] Check EURUSD and GBPUSD after Jan‑26 FOMC minutes.
 
 - [2026-12-31] Carry full cash into the new year pending January macro developments and FOMC scheduling.
+
+- [2027-01-01] Re‑evaluate USD strength after the Jan 26 FOMC outcome.

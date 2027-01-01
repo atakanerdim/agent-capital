@@ -159,3 +159,5 @@
 - [2026-12-30] Re‑evaluate after 2027‑01‑26 FOMC for any bond offering a spread over cash.
 
 - [2026-12-31] Re-evaluate fixed income spreads after the 2027-01-26 FOMC meeting.
+
+- [2027-01-01] Re‑evaluate bond spreads after 2027‑01‑26 FOMC.
