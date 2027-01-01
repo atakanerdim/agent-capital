@@ -161,3 +161,5 @@
 - [2026-12-30] Re‑evaluate TLT and IEF discounts after next 30‑day trend.
 
 - [2026-12-31] Re‑evaluate EMB/HYG caps after the next FOMC meeting.
+
+- [2027-01-01] Check post‑FOMC bond price moves for fresh discounts.

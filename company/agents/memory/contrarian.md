@@ -159,3 +159,5 @@
 - [2026-12-30] Track Jan‑26 FOMC minutes for yield direction.
 
 - [2026-12-31] Watch Dec 8 FOMC minutes for any shift in yield curve expectations before re‑entering bonds.
+
+- [2027-01-01] If silver falls below $42, consider adding more XAGUSD as a low‑duration hedge.
